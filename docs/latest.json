@@ -1,12 +1,18 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "name": "Juli",
-  "greeting": "Buenos días, Juli. Viernes: aguanta un poquito más que ya se acerca el descanso.",
-  "greeting_id": "fri_01",
+  "greeting": "¡Buen día, Juli! Que hoy encuentres foco en lo importante. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_16",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
+      {
+        "key": "rain_outing",
+        "priority": 1,
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 17:00).",
+        "detail": ""
+      },
       {
         "key": "feels_extreme_hot",
         "priority": 4,
@@ -20,42 +26,42 @@
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 12 °C a 23 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor, lluvia moderada (44 %) · buena noticia: <a href=\"https://www.dw.com/es/el-grupo-francés-justice-revela-cómo-creó-la-banda-sonora-de-grand-theft-auto-vi/a-80080339?maca=spa-rss-sp-all-1122-xml-mrss\">El grupo francés Justice revela cómo creó la banda sonora de Grand Theft Auto VI</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 63 %, lluvia 56 %, aire 60 %, TRM 70 %</i>"
+    "useful_line": "💡 Hoy: Clima: 11 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&amp;at_campaign=rss\">\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 53 %, lluvia 84 %, aire 60 %, TRM 56 %</i>"
   },
   "summary": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "sent": "1",
-    "temp_min": "12.1",
-    "temp_max": "23.0",
-    "rain_prob": "44",
-    "aqi": "73",
-    "trm": "3630.89",
+    "temp_min": "10.8",
+    "temp_max": "21.7",
+    "rain_prob": "100",
+    "aqi": "75",
+    "trm": "3498.46",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "fri_01"
+    "greeting_id": "gen_16"
   },
   "weather": {
     "temp": {
-      "value": 19.9,
-      "low": 18.4,
-      "high": 21.3,
-      "spread": 2.900000000000002,
+      "value": 20.1,
+      "low": 16.6,
+      "high": 20.5,
+      "spread": 3.8999999999999986,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 63
+      "score": 53
     },
     "feels_like": {
-      "value": 18.6,
-      "low": 17.7,
-      "high": 20.3,
-      "spread": 2.6000000000000014,
+      "value": 18.9,
+      "low": 17.6,
+      "high": 20.1,
+      "spread": 2.5,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -64,13 +70,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 74
+      "score": 75
     },
     "tmin": {
-      "value": 12.1,
-      "low": 9.9,
-      "high": 12.3,
-      "spread": 2.4000000000000004,
+      "value": 10.8,
+      "low": 9.5,
+      "high": 10.9,
+      "spread": 1.4000000000000004,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 86
+    },
+    "tmax": {
+      "value": 21.7,
+      "low": 20.7,
+      "high": 23.1,
+      "spread": 2.400000000000002,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -81,26 +102,11 @@
       ],
       "score": 76
     },
-    "tmax": {
-      "value": 23.0,
-      "low": 20.1,
-      "high": 23.1,
-      "spread": 3.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 70
-    },
     "wind_kmh": {
-      "value": 6.6,
-      "low": 3.3,
-      "high": 11.1,
-      "spread": 7.8,
+      "value": 7.4,
+      "low": 2.4,
+      "high": 7.4,
+      "spread": 5.0,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -109,12 +115,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 84
+      "score": 90
     },
     "uv": {
-      "value": 8.85,
-      "low": 8.85,
-      "high": 8.85,
+      "value": 8.8,
+      "low": 8.8,
+      "high": 8.8,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,10 +132,24 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 0.0,
-        "low": 0.0,
-        "high": 0.0,
-        "spread": 0.0,
+        "value": 24.0,
+        "low": 19.0,
+        "high": 29.0,
+        "spread": 10.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 88
+      },
+      "tarde": {
+        "value": 99.5,
+        "low": 99.0,
+        "high": 100.0,
+        "spread": 1.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -139,69 +159,55 @@
         ],
         "score": 98
       },
-      "tarde": {
-        "value": 39.5,
-        "low": 7.0,
-        "high": 72.0,
-        "spread": 65.0,
-        "n": 2,
-        "confidence": "baja",
-        "disagree": true,
-        "sources": [
-          "Open-Meteo/ECMWF",
-          "Open-Meteo/GFS"
-        ],
-        "score": 50
-      },
       "noche": {
-        "value": 44.5,
-        "low": 7.0,
-        "high": 82.0,
-        "spread": 75.0,
+        "value": 98.5,
+        "low": 97.0,
+        "high": 100.0,
+        "spread": 3.0,
         "n": 2,
-        "confidence": "baja",
-        "disagree": true,
+        "confidence": "media",
+        "disagree": false,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 50
+        "score": 96
       }
     },
-    "rain_peak_hour": 18,
-    "rain_peak_pct": 44.5,
+    "rain_peak_hour": 17,
+    "rain_peak_pct": 99.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "baja",
+    "confidence": "media",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
     ],
-    "rain_confidence": "baja",
-    "rain_note": "lluvia poco probable, aunque un modelo sí la ve",
+    "rain_confidence": "alta",
+    "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 10.3,
-        "high": 21.1,
+        "low": 9.7,
+        "high": 22.5,
         "n": 3
       },
       "tarde": {
-        "low": 18.6,
-        "high": 23.2,
+        "low": 16.4,
+        "high": 23.1,
         "n": 3
       },
       "noche": {
-        "low": 12.0,
-        "high": 16.3,
+        "low": 13.1,
+        "high": 15.3,
         "n": 3
       }
     },
-    "score": 63,
-    "rain_score": 56,
-    "now_hour": 16,
+    "score": 53,
+    "rain_score": 84,
+    "now_hour": 15,
     "period_hours": {
       "mañana": [
         6,
@@ -218,7 +224,7 @@
     }
   },
   "air": {
-    "aqi": 73.0,
+    "aqi": 75.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -227,34 +233,34 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3630.89,
-    "valid_from": "2026-11-26",
-    "previous": 3592.03,
-    "change_abs": 38.85999999999967,
-    "change_pct": 1.0818395169305286,
-    "avg30": 3316.3721052631577,
-    "vs_avg30_pct": 9.483793879392941,
+    "value": 3498.46,
+    "valid_from": "2026-11-28",
+    "previous": 3630.89,
+    "change_abs": null,
+    "change_pct": null,
+    "avg30": 3334.8163157894737,
+    "vs_avg30_pct": 4.907127371175339,
     "is_min30": false,
-    "is_max30": true,
-    "backup_value": 3577.078376,
+    "is_max30": false,
+    "backup_value": 3574.92907,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
-    "confidence": "alta",
-    "score": 70,
-    "valid_until": "2026-11-27",
-    "is_weekend_or_holiday": false
+    "confidence": "media",
+    "score": 56,
+    "valid_until": "2026-11-30",
+    "is_weekend_or_holiday": true
   },
   "news": [
     {
-      "title": "Pico y Placa Bogotá: evita multas este viernes",
-      "link": "https://www.infobae.com/colombia/2026/11/27/pico-y-placa-bogota-evita-multas-este-viernes/",
-      "source": "Infobae Colombia"
+      "title": "Así será pico y placa en Bogotá en diciembre 2026: ¿cuándo se define si hay restricción el 24 y 31?",
+      "link": "https://caracol.com.co/2026/11/28/asi-sera-pico-y-placa-en-bogota-en-diciembre-2026-cuando-se-define-si-hay-restriccion-el-24-y-31/",
+      "source": "Caracol Radio"
     }
   ],
   "quote": {
-    "text": "La imaginación es más importante que el conocimiento.",
+    "text": "Lo importante es no dejar de hacerse preguntas.",
     "author": "Albert Einstein",
     "origin": "local"
   }
