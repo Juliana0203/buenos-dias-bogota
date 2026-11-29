@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "name": "Juli",
-  "greeting": "¡Buen día, Juli! Que hoy encuentres foco en lo importante. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_16",
+  "greeting": "¡Hola, Juli! Un resumen directo al grano para tu domingo. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_21",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,57 +10,57 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 17:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 15:00).",
         "detail": ""
       },
       {
-        "key": "feels_extreme_hot",
-        "priority": 4,
-        "headline": "🌡️ <b>Calor inusual en Bogotá:</b> sensación térmica de hasta 23 °C; usa ropa fresca e hidrátate.",
+        "key": "mobility_news",
+        "priority": 2,
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.infobae.com/colombia/2026/11/29/carrera-atletica-en-la-manana-del-domingo-29-de-noviembre-vuelve-a-generar-molestia-en-residentes-de-bogota-deporte-si-encierro-no/\">Carrera atlética en la mañana del domingo 29 de noviembre vuelve a generar molestia en residentes de Bogotá: “Deporte sí, encierro no”</a> (Infobae Colombia).",
         "detail": ""
       },
       {
         "key": "uv_extreme",
         "priority": 5,
-        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 9; indispensable bloqueador solar.",
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 11 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&amp;at_campaign=rss\">\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 53 %, lluvia 84 %, aire 60 %, TRM 56 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a entre 19 y 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://es.mongabay.com/2026/11/dia-internacional-jaguar-historias-conservacion-felino-lecturas-ambientales/\">Día Internacional del Jaguar: cinco historias sobre la conservación del felino más grande de América | Lecturas ambientales</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 69 %, lluvia 78 %, aire 60 %, TRM 56 %</i>"
   },
   "summary": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "sent": "1",
-    "temp_min": "10.8",
-    "temp_max": "21.7",
+    "temp_min": "11.5",
+    "temp_max": "20.7",
     "rain_prob": "100",
-    "aqi": "75",
+    "aqi": "62",
     "trm": "3498.46",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_16"
+    "greeting_id": "gen_21"
   },
   "weather": {
     "temp": {
-      "value": 20.1,
-      "low": 16.6,
-      "high": 20.5,
-      "spread": 3.8999999999999986,
+      "value": 18.4,
+      "low": 18.0,
+      "high": 18.9,
+      "spread": 0.8999999999999986,
       "n": 3,
-      "confidence": "media",
-      "disagree": true,
+      "confidence": "alta",
+      "disagree": false,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 53
+      "score": 83
     },
     "feels_like": {
-      "value": 18.9,
-      "low": 17.6,
-      "high": 20.1,
+      "value": 17.8,
+      "low": 17.2,
+      "high": 19.7,
       "spread": 2.5,
       "n": 3,
       "confidence": "alta",
@@ -73,10 +73,10 @@
       "score": 75
     },
     "tmin": {
-      "value": 10.8,
-      "low": 9.5,
-      "high": 10.9,
-      "spread": 1.4000000000000004,
+      "value": 11.5,
+      "low": 10.4,
+      "high": 13.3,
+      "spread": 2.9000000000000004,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -85,28 +85,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 86
+      "score": 71
     },
     "tmax": {
-      "value": 21.7,
-      "low": 20.7,
-      "high": 23.1,
-      "spread": 2.400000000000002,
+      "value": 20.7,
+      "low": 19.2,
+      "high": 22.3,
+      "spread": 3.1000000000000014,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 76
+      "score": 69
     },
     "wind_kmh": {
-      "value": 7.4,
-      "low": 2.4,
-      "high": 7.4,
-      "spread": 5.0,
+      "value": 10.6,
+      "low": 1.8,
+      "high": 11.2,
+      "spread": 9.399999999999999,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +115,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 90
+      "score": 81
     },
     "uv": {
-      "value": 8.8,
-      "low": 8.8,
-      "high": 8.8,
+      "value": 8.25,
+      "low": 8.25,
+      "high": 8.25,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,24 +132,24 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 24.0,
-        "low": 19.0,
-        "high": 29.0,
-        "spread": 10.0,
+        "value": 56.5,
+        "low": 43.0,
+        "high": 70.0,
+        "spread": 27.0,
         "n": 2,
-        "confidence": "media",
-        "disagree": false,
+        "confidence": "baja",
+        "disagree": true,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 88
+        "score": 68
       },
       "tarde": {
-        "value": 99.5,
-        "low": 99.0,
+        "value": 100.0,
+        "low": 100.0,
         "high": 100.0,
-        "spread": 1.0,
+        "spread": 0.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -160,10 +160,10 @@
         "score": 98
       },
       "noche": {
-        "value": 98.5,
-        "low": 97.0,
+        "value": 99.0,
+        "low": 98.0,
         "high": 100.0,
-        "spread": 3.0,
+        "spread": 2.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -171,42 +171,42 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 96
+        "score": 98
       }
     },
-    "rain_peak_hour": 17,
-    "rain_peak_pct": 99.5,
+    "rain_peak_hour": 15,
+    "rain_peak_pct": 100.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "media",
+    "confidence": "baja",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
     ],
-    "rain_confidence": "alta",
+    "rain_confidence": "baja",
     "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 9.7,
-        "high": 22.5,
+        "low": 10.2,
+        "high": 20.7,
         "n": 3
       },
       "tarde": {
-        "low": 16.4,
-        "high": 23.1,
+        "low": 16.3,
+        "high": 22.5,
         "n": 3
       },
       "noche": {
-        "low": 13.1,
-        "high": 15.3,
+        "low": 13.5,
+        "high": 15.2,
         "n": 3
       }
     },
-    "score": 53,
-    "rain_score": 84,
+    "score": 69,
+    "rain_score": 78,
     "now_hour": 15,
     "period_hours": {
       "mañana": [
@@ -224,7 +224,7 @@
     }
   },
   "air": {
-    "aqi": 75.0,
+    "aqi": 62.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -238,11 +238,11 @@
     "previous": 3630.89,
     "change_abs": null,
     "change_pct": null,
-    "avg30": 3334.8163157894737,
-    "vs_avg30_pct": 4.907127371175339,
+    "avg30": 3344.397777777778,
+    "vs_avg30_pct": 4.606575905710301,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3574.92907,
+    "backup_value": 3574.686737,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
@@ -254,14 +254,29 @@
   },
   "news": [
     {
-      "title": "Así será pico y placa en Bogotá en diciembre 2026: ¿cuándo se define si hay restricción el 24 y 31?",
-      "link": "https://caracol.com.co/2026/11/28/asi-sera-pico-y-placa-en-bogota-en-diciembre-2026-cuando-se-define-si-hay-restriccion-el-24-y-31/",
-      "source": "Caracol Radio"
+      "title": "Estas eran las páginas web falsas del SOAT y el pico y placa solidario que usaba una peligrosa red delincuencial para estafar en Bogotá",
+      "link": "https://www.eltiempo.com/bogota/estas-eran-las-paginas-web-falsas-del-soat-y-el-pico-y-placa-solidario-que-usaba-una-peligrosa-red-delincuencial-para-estafar-en-bogota-3605316",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Desmantelan red que creaba páginas web falsas del SOAT y el pico y placa solidario en Bogotá: hay más de 294 víctimas",
+      "link": "https://www.eltiempo.com/bogota/desmantelan-red-que-creaba-paginas-web-falsas-del-soat-y-el-pico-y-placa-solidario-en-bogota-hay-mas-de-294-victimas-3605313",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Imputan a seis personas por crear más de 150 páginas falsas de Soat y Pico y Placa solidario con más de 294 víctimas",
+      "link": "https://www.infobae.com/colombia/2026/11/29/imputan-a-seis-personas-por-crear-mas-de-150-paginas-falsas-de-soat-y-pico-y-placa-solidario-con-mas-de-294-victimas/",
+      "source": "Infobae Colombia"
+    },
+    {
+      "title": "Carrera atlética en la mañana del domingo 29 de noviembre vuelve a generar molestia en residentes de Bogotá: “Deporte sí, encierro no”",
+      "link": "https://www.infobae.com/colombia/2026/11/29/carrera-atletica-en-la-manana-del-domingo-29-de-noviembre-vuelve-a-generar-molestia-en-residentes-de-bogota-deporte-si-encierro-no/",
+      "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "Lo importante es no dejar de hacerse preguntas.",
-    "author": "Albert Einstein",
+    "text": "Siempre parece imposible hasta que se hace.",
+    "author": "Nelson Mandela",
     "origin": "local"
   }
 }
