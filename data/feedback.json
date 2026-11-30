@@ -1,0 +1,103 @@
+{
+  "last_update_id": 0,
+  "processed_callback_ids": [],
+  "topic_adjustments": {},
+  "read_ids": [],
+  "saved_ids": [],
+  "piece_catalog": {
+    "p_44753665": {
+      "id": "p_44753665",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "title_es": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "url": "https://huggingface.co/papers/2611.29912",
+      "topic": "ml_applied",
+      "topic_label": "Machine learning aplicado",
+      "role": "Paper accesible",
+      "hook": "Relevante para machine learning aplicado por benchmark, evaluation, multimodal · por Jiarui Guo et al.",
+      "summary_es": "[EN] This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals.",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_13a554a7": {
+      "id": "p_13a554a7",
+      "title": "Latent Class Concept Bottleneck Models",
+      "title_es": "Latent Class Concept Bottleneck Models",
+      "url": "http://arxiv.org/abs/2611.36090v1",
+      "topic": "prob_optimization",
+      "topic_label": "Probabilidad y optimización",
+      "role": "Paper profundo",
+      "hook": "Relevante para probabilidad y optimización por bayesian, stochastic · área stat.ML, cs.LG.",
+      "summary_es": "[EN] Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts.",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_cab96f47": {
+      "id": "p_cab96f47",
+      "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "title_es": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "url": "https://huggingface.co/papers/2611.32016",
+      "topic": "software_engineering",
+      "topic_label": "Ingeniería de software",
+      "role": "Paper aplicado",
+      "hook": "Relevante para ingeniería de software por github, framework, tool · por Liyang Li et al.",
+      "summary_es": "[EN] We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls.",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_02a08843": {
+      "id": "p_02a08843",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "title_es": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "topic": "small_models_edge",
+      "topic_label": "Modelos pequeños y edge/offline AI",
+      "role": "Noticia / Lanzamiento",
+      "hook": "Relevante para modelos pequeños y edge/offline ai por llama.cpp.",
+      "summary_es": "",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_c14e84e2": {
+      "id": "p_c14e84e2",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title_es": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "topic": "ml_applied",
+      "topic_label": "Machine learning aplicado",
+      "role": "Noticia / Lanzamiento",
+      "hook": "Relevante para machine learning aplicado por agent, llm.",
+      "summary_es": "[EN] We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_603f4817": {
+      "id": "p_603f4817",
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "title_es": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "url": "http://arxiv.org/abs/2611.36091v1",
+      "topic": "small_models_edge",
+      "topic_label": "Modelos pequeños y edge/offline AI",
+      "role": "Herramienta / Repo",
+      "hook": "Relevante para modelos pequeños y edge/offline ai por offline, distillation · conecta con Aula Ya (student, offline) · área cs.CL, eess.AS.",
+      "summary_es": "[EN] TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models.",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    },
+    "p_cdbe3076": {
+      "id": "p_cdbe3076",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "title_es": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "topic": "software_engineering",
+      "topic_label": "Ingeniería de software",
+      "role": "Joya de la semana",
+      "hook": "Relevante para ingeniería de software por database · 208 votos en Hacker News.",
+      "summary_es": "",
+      "week": "2026-W48",
+      "date": "2026-11-29"
+    }
+  },
+  "events": [],
+  "last_format_index": null,
+  "sent_weeks": []
+}

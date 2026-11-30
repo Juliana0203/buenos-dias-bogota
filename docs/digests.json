@@ -1,0 +1,131 @@
+[
+  {
+    "week_id": "2026-W48",
+    "year": 2026,
+    "week_num": 48,
+    "date": "2026-11-29",
+    "format_name": "ranking_top5",
+    "story_of_the_week": "Foco en machine learning aplicado (2 de 7 lecturas, destacando Hugging Face Papers, arXiv).",
+    "topics": [
+      "Ingeniería de software",
+      "Machine learning aplicado",
+      "Modelos pequeños y edge/offline AI",
+      "Probabilidad y optimización"
+    ],
+    "markdown_path": "digests/2026/2026-W48.md",
+    "pieces": [
+      {
+        "id": "p_44753665",
+        "role": "Paper accesible",
+        "topic": "ml_applied",
+        "topic_label": "Machine learning aplicado",
+        "original_title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "title_es": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "hook": "Relevante para machine learning aplicado por benchmark, evaluation, multimodal · por Jiarui Guo et al.",
+        "summary_es": "[EN] This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals.",
+        "reading_minutes": 0,
+        "url": "https://huggingface.co/papers/2611.29912",
+        "source": "Hugging Face Papers",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_13a554a7",
+        "role": "Paper profundo",
+        "topic": "prob_optimization",
+        "topic_label": "Probabilidad y optimización",
+        "original_title": "Latent Class Concept Bottleneck Models",
+        "title_es": "Latent Class Concept Bottleneck Models",
+        "hook": "Relevante para probabilidad y optimización por bayesian, stochastic · área stat.ML, cs.LG.",
+        "summary_es": "[EN] Concept bottleneck models (CBMs) are interpretable image models that predict a target through a layer of human-understandable concepts.",
+        "reading_minutes": 0,
+        "url": "http://arxiv.org/abs/2611.36090v1",
+        "source": "arXiv",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_cab96f47",
+        "role": "Paper aplicado",
+        "topic": "software_engineering",
+        "topic_label": "Ingeniería de software",
+        "original_title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "title_es": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+        "hook": "Relevante para ingeniería de software por github, framework, tool · por Liyang Li et al.",
+        "summary_es": "[EN] We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls.",
+        "reading_minutes": 0,
+        "url": "https://huggingface.co/papers/2611.32016",
+        "source": "Hugging Face Papers",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_02a08843",
+        "role": "Noticia / Lanzamiento",
+        "topic": "small_models_edge",
+        "topic_label": "Modelos pequeños y edge/offline AI",
+        "original_title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "title_es": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "hook": "Relevante para modelos pequeños y edge/offline ai por llama.cpp.",
+        "summary_es": "",
+        "reading_minutes": 0,
+        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "source": "Hugging Face Blog",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_c14e84e2",
+        "role": "Noticia / Lanzamiento",
+        "topic": "ml_applied",
+        "topic_label": "Machine learning aplicado",
+        "original_title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "title_es": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "hook": "Relevante para machine learning aplicado por agent, llm.",
+        "summary_es": "[EN] We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.",
+        "reading_minutes": 2,
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "source": "Simon Willison",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_603f4817",
+        "role": "Herramienta / Repo",
+        "topic": "small_models_edge",
+        "topic_label": "Modelos pequeños y edge/offline AI",
+        "original_title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+        "title_es": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+        "hook": "Relevante para modelos pequeños y edge/offline ai por offline, distillation · conecta con Aula Ya (student, offline) · área cs.CL, eess.AS.",
+        "summary_es": "[EN] TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models.",
+        "reading_minutes": 0,
+        "url": "http://arxiv.org/abs/2611.36091v1",
+        "source": "arXiv",
+        "outside_radar": false,
+        "project_line": "Conexión con Aula Ya (por student, offline): aplicable a educación rural offline con IA local y SMS."
+      },
+      {
+        "id": "p_cdbe3076",
+        "role": "Joya de la semana",
+        "topic": "software_engineering",
+        "topic_label": "Ingeniería de software",
+        "original_title": "Nearly 2B credentials exposed in a publicly accessible database",
+        "title_es": "Nearly 2B credentials exposed in a publicly accessible database",
+        "hook": "Relevante para ingeniería de software por database · 208 votos en Hacker News.",
+        "summary_es": "",
+        "reading_minutes": 0,
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "source": "Hacker News",
+        "outside_radar": true,
+        "project_line": ""
+      }
+    ],
+    "concept": {
+      "term": "Cuantización de pesos",
+      "explanation": "Consiste en reducir la precisión numérica de los parámetros de un modelo (por ejemplo, de 16 bits a 4 bits) para que ocupe hasta cuatro veces menos memoria y corra en CPU o dispositivos locales.",
+      "everyday_example": "Es como guardar una fotografía en JPEG de alta calidad en vez de RAW sin comprimir: visualmente es casi idéntica, pero cabe en el teléfono y abre al instante.",
+      "from_readings": true
+    },
+    "challenge": "Lectura enfocada (20 min): lee el abstract y la conclusión de «SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems» y escribe 3 notas concretas sobre cómo aplicar la idea en tu stack."
+  }
+]

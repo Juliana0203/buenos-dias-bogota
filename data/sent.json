@@ -1,5 +1,7 @@
 {
-  "sent_weeks": [],
+  "sent_weeks": [
+    "2026-W48"
+  ],
   "last_trm_extreme_date": "2026-11-26",
-  "last_weekly_format_index": null
+  "last_weekly_format_index": 0
 }
