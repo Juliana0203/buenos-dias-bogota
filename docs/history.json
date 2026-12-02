@@ -454,5 +454,17 @@
   "confidence": "baja",
   "sources": "Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
   "greeting_id": "gen_27"
+ },
+ {
+  "date": "2026-12-02",
+  "sent": "1",
+  "temp_min": "11.4",
+  "temp_max": "22.0",
+  "rain_prob": "100",
+  "aqi": "66",
+  "trm": "3490.60",
+  "confidence": "baja",
+  "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
+  "greeting_id": "gen_06"
  }
 ]

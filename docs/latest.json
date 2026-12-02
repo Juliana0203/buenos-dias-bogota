@@ -1,43 +1,236 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "name": "Juli",
-  "greeting": "Hola, Juli. Que hoy avances en lo que más te entusiasma.",
-  "greeting_id": "gen_27",
+  "greeting": "Hola, Juli. Un día nuevo para hacerlo con ganas y con calma. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_06",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
       {
-        "key": "mobility_news",
-        "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.infobae.com/colombia/2026/11/30/movilidad-en-bogota-en-vivo-hoy-30-de-noviembre-accidente-de-transito-en-una-de-las-salidas-de-la-ciudad-afecta-el-transito/\">Movilidad en Bogotá del lunes 30 de noviembre: siniestros, desvíos y suspensiones parciales en TransMilenio marcaron el tránsito en la capital</a> (Infobae Colombia).",
+        "key": "rain_outing",
+        "priority": 1,
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 14:00).",
         "detail": ""
       },
       {
-        "key": "trm_move",
-        "priority": 6,
-        "headline": "💵 <b>Movimiento en la TRM:</b> $3.498,46 por dólar (-3,65% vs. ayer).",
+        "key": "mobility_news",
+        "priority": 2,
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/reportan-cierre-vial-por-intento-de-robo-que-termino-con-muerto-en-bogota-conductor-atropello-a-ladron-y-senalado-se-habria-disparado-accidentalmente-3606070\">Reportan cierre vial por intento de robo que terminó con muerto en Bogotá: conductor atropelló a ladrón y señalado se habría disparado accidentalmente</a> (El Tiempo - Bogotá) (+1 alerta(s) más).",
+        "detail": ""
+      },
+      {
+        "key": "feels_extreme_hot",
+        "priority": 4,
+        "headline": "🌡️ <b>Calor inusual en Bogotá:</b> sensación térmica de hasta 24 °C; usa ropa fresca e hidrátate.",
+        "detail": ""
+      },
+      {
+        "key": "uv_extreme",
+        "priority": 5,
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: buena noticia: <a href=\"https://es.mongabay.com/2026/11/dia-internacional-jaguar-historias-conservacion-felino-lecturas-ambientales/\">Día Internacional del Jaguar: cinco historias sobre la conservación del felino más grande de América | Lecturas ambientales</a>.",
-    "confidence_line": "<i>Confianza del dato: aire 60 %, TRM 95 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 10 y 14 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-01/cientificos-belgas-logran-con-ia-que-la-cerveza-sin-alcohol-sepa-como-la-original.html\">Científicos belgas logran con IA que la cerveza sin alcohol sepa como la original</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 52 %, lluvia 85 %, aire 60 %, TRM 88 %</i>"
   },
   "summary": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "sent": "1",
-    "temp_min": "",
-    "temp_max": "",
-    "rain_prob": "",
-    "aqi": "53",
-    "trm": "3498.46",
+    "temp_min": "11.4",
+    "temp_max": "22.0",
+    "rain_prob": "100",
+    "aqi": "66",
+    "trm": "3490.60",
     "confidence": "baja",
-    "sources": "Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_27"
+    "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
+    "greeting_id": "gen_06"
   },
-  "weather": null,
+  "weather": {
+    "temp": {
+      "value": 12.6,
+      "low": 9.7,
+      "high": 13.7,
+      "spread": 4.0,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 52
+    },
+    "feels_like": {
+      "value": 12.5,
+      "low": 8.6,
+      "high": 12.8,
+      "spread": 4.200000000000001,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 58
+    },
+    "tmin": {
+      "value": 11.4,
+      "low": 9.7,
+      "high": 13.7,
+      "spread": 4.0,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 60
+    },
+    "tmax": {
+      "value": 22.0,
+      "low": 21.2,
+      "high": 22.5,
+      "spread": 1.3000000000000007,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 87
+    },
+    "wind_kmh": {
+      "value": 5.4,
+      "low": 1.3,
+      "high": 5.4,
+      "spread": 4.1000000000000005,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 92
+    },
+    "uv": {
+      "value": 8.0,
+      "low": 8.0,
+      "high": 8.0,
+      "spread": 0.0,
+      "n": 1,
+      "confidence": "baja",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/GFS"
+      ],
+      "score": 60
+    },
+    "rain_periods": {
+      "mañana": {
+        "value": 33.0,
+        "low": 32.0,
+        "high": 34.0,
+        "spread": 2.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 98
+      },
+      "tarde": {
+        "value": 100.0,
+        "low": 100.0,
+        "high": 100.0,
+        "spread": 0.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 98
+      },
+      "noche": {
+        "value": 95.0,
+        "low": 90.0,
+        "high": 100.0,
+        "spread": 10.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 88
+      }
+    },
+    "rain_peak_hour": 14,
+    "rain_peak_pct": 100.0,
+    "sources": [
+      "Open-Meteo/ECMWF",
+      "Open-Meteo/GFS",
+      "Open-Meteo/ICON"
+    ],
+    "confidence": "media",
+    "rain_sources": [
+      "Open-Meteo/ECMWF",
+      "Open-Meteo/GFS"
+    ],
+    "rain_confidence": "alta",
+    "rain_note": "lluvia probable, aunque un modelo no la ve",
+    "feels_periods": {
+      "mañana": {
+        "low": 12.5,
+        "high": 23.2,
+        "n": 3
+      },
+      "tarde": {
+        "low": 17.2,
+        "high": 23.7,
+        "n": 3
+      },
+      "noche": {
+        "low": 14.9,
+        "high": 16.6,
+        "n": 3
+      }
+    },
+    "score": 52,
+    "rain_score": 85,
+    "now_hour": 6,
+    "period_hours": {
+      "mañana": [
+        6,
+        12
+      ],
+      "tarde": [
+        12,
+        18
+      ],
+      "noche": [
+        18,
+        24
+      ]
+    }
+  },
   "air": {
-    "aqi": 53.0,
+    "aqi": 66.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -46,40 +239,50 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3498.46,
-    "valid_from": "2026-11-28",
-    "previous": 3630.89,
-    "change_abs": -132.42999999999984,
-    "change_pct": -3.6473151210860104,
-    "avg30": 3354.8382352941176,
-    "vs_avg30_pct": 4.281033976390555,
+    "value": 3490.6,
+    "valid_from": "2026-12-02",
+    "previous": 3495.77,
+    "change_abs": -5.170000000000073,
+    "change_pct": -0.14789302499878634,
+    "avg30": 3379.757222222222,
+    "vs_avg30_pct": 3.279607690427472,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3490.52627,
+    "backup_value": 3511.605373,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 95,
-    "valid_until": "2026-11-30",
+    "score": 88,
+    "valid_until": "2026-12-02",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "¿Dónde habrá marchas esta semana en Bogotá? Programe sus recorridos hasta el 4 de diciembre",
-      "link": "https://caracol.com.co/2026/11/30/donde-habra-marchas-esta-semana-en-bogota-programe-sus-recorridos-hasta-el-4-de-diciembre/",
-      "source": "Caracol Radio"
+      "title": "Reportan cierre vial por intento de robo que terminó con muerto en Bogotá: conductor atropelló a ladrón y señalado se habría disparado accidentalmente",
+      "link": "https://www.eltiempo.com/bogota/reportan-cierre-vial-por-intento-de-robo-que-termino-con-muerto-en-bogota-conductor-atropello-a-ladron-y-senalado-se-habria-disparado-accidentalmente-3606070",
+      "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "Movilidad en Bogotá del lunes 30 de noviembre: siniestros, desvíos y suspensiones parciales en TransMilenio marcaron el tránsito en la capital",
-      "link": "https://www.infobae.com/colombia/2026/11/30/movilidad-en-bogota-en-vivo-hoy-30-de-noviembre-accidente-de-transito-en-una-de-las-salidas-de-la-ciudad-afecta-el-transito/",
+      "title": "Movilidad en Bogotá del martes 1 de diciembre: cierres, protesta y accidente con lesionado afectaron el tránsito en la capital",
+      "link": "https://www.infobae.com/colombia/2026/12/01/movilidad-en-bogota-en-vivo-hoy-1-de-diciembre-tres-incidentes-afectan-el-trafico-en-la-ciudad/",
       "source": "Infobae Colombia"
+    },
+    {
+      "title": "Pico y placa en Bogotá para este miércoles 2 de diciembre de 2026: consulte las restricciones para carros particulares y taxis",
+      "link": "https://www.eltiempo.com/bogota/pico-y-placa-en-bogota-para-este-miercoles-2-de-diciembre-de-2026-consulte-las-restricciones-para-carros-particulares-y-taxis-3605834",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Parqueo Pago en Bogotá: la Terminal revela las cifras del sistema y hace una advertencia sobre la seguridad de los vehículos en esos puntos",
+      "link": "https://www.eltiempo.com/bogota/parqueo-pago-en-bogota-la-terminal-revela-las-cifras-del-sistema-y-hace-una-advertencia-sobre-la-seguridad-de-los-vehiculos-3605661",
+      "source": "El Tiempo - Bogotá"
     }
   ],
   "quote": {
-    "text": "La educación es el arma más poderosa que puedes usar para cambiar el mundo.",
-    "author": "Nelson Mandela",
+    "text": "El éxito es la suma de pequeños esfuerzos repetidos día tras día.",
+    "author": "Robert Collier",
     "origin": "local"
   }
 }
