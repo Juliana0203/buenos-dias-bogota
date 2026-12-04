@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "name": "Juli",
-  "greeting": "¡Arriba ese ánimo, Juli! Que tengas un jueves muy productivo. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_12",
+  "greeting": "Buenos días, Juli. Un viernes más para avanzar paso a paso. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_17",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,43 +10,94 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 15:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 91 % en la tarde (pico hacia las 17:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/vehiculos/articulo/para-escapar-del-trancon-vehiculo-invadio-una-ciclorruta-en-el-norte-de-bogota-pero-vecinos-no-lo-dejaron-seguir/202659/\">Para escapar del trancón, vehículo invadió una ciclorruta en el norte de Bogotá, pero vecinos no lo dejaron seguir</a> (Semana - Bogotá) (+1 alerta(s) más).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/karol-g-en-bogota-estas-son-las-rutas-de-transmilenio-los-cierres-viales-y-desvios-que-tendran-los-alrededores-de-el-campin-durante-los-conciertos-3607035\">Karol G en Bogotá: estas son las rutas de TransMilenio, los cierres viales y desvíos que tendrán los alrededores de El Campín durante los conciertos</a> (El Tiempo - Bogotá).",
+        "detail": ""
+      },
+      {
+        "key": "feels_extreme_hot",
+        "priority": 4,
+        "headline": "🌡️ <b>Calor inusual en Bogotá:</b> sensación térmica de hasta 23 °C; usa ropa fresca e hidrátate.",
         "detail": ""
       },
       {
         "key": "uv_extreme",
         "priority": 5,
-        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 9; indispensable bloqueador solar.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 11 y 14 °C a 21 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://www.dw.com/es/la-idea-finlandesa-que-reduce-el-estrés-ver-cachorros-24-horas-al-día/a-80131266?maca=spa-rss-sp-all-1122-xml-mrss\">La idea finlandesa que reduce el estrés: ver cachorros 24 horas al día</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 68 %, lluvia 68 %, aire 60 %, TRM 84 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&amp;at_campaign=rss\">Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 70 %, lluvia 64 %, aire 60 %, TRM 73 %</i>"
   },
   "summary": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "sent": "1",
-    "temp_min": "13.9",
-    "temp_max": "20.6",
-    "rain_prob": "100",
-    "aqi": "57",
-    "trm": "3468.37",
+    "temp_min": "12.1",
+    "temp_max": "21.6",
+    "rain_prob": "91",
+    "aqi": "61",
+    "trm": "3517.43",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_12"
+    "greeting_id": "gen_17"
   },
   "weather": {
     "temp": {
-      "value": 18.6,
+      "value": 18.7,
+      "low": 17.8,
+      "high": 19.1,
+      "spread": 1.3000000000000007,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 79
+    },
+    "feels_like": {
+      "value": 17.8,
       "low": 17.3,
-      "high": 18.8,
-      "spread": 1.5,
+      "high": 18.6,
+      "spread": 1.3000000000000007,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 87
+    },
+    "tmin": {
+      "value": 12.1,
+      "low": 10.9,
+      "high": 13.9,
+      "spread": 3.0,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 70
+    },
+    "tmax": {
+      "value": 21.6,
+      "low": 20.8,
+      "high": 23.1,
+      "spread": 2.3000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -57,56 +108,11 @@
       ],
       "score": 77
     },
-    "feels_like": {
-      "value": 19.2,
-      "low": 15.7,
-      "high": 19.8,
-      "spread": 4.100000000000001,
-      "n": 3,
-      "confidence": "media",
-      "disagree": true,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 59
-    },
-    "tmin": {
-      "value": 13.9,
-      "low": 11.3,
-      "high": 14.5,
-      "spread": 3.1999999999999993,
-      "n": 3,
-      "confidence": "media",
-      "disagree": true,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 68
-    },
-    "tmax": {
-      "value": 20.6,
-      "low": 19.5,
-      "high": 21.5,
-      "spread": 2.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 80
-    },
     "wind_kmh": {
-      "value": 4.7,
-      "low": 2.7,
-      "high": 10.4,
-      "spread": 7.7,
+      "value": 8.6,
+      "low": 5.4,
+      "high": 12.0,
+      "spread": 6.6,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +121,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 85
+      "score": 87
     },
     "uv": {
-      "value": 8.0,
-      "low": 8.0,
-      "high": 8.0,
+      "value": 8.9,
+      "low": 8.9,
+      "high": 8.9,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,10 +138,38 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 73.0,
-        "low": 51.0,
-        "high": 95.0,
-        "spread": 44.0,
+        "value": 10.0,
+        "low": 0.0,
+        "high": 20.0,
+        "spread": 20.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 76
+      },
+      "tarde": {
+        "value": 91.0,
+        "low": 82.0,
+        "high": 100.0,
+        "spread": 18.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 78
+      },
+      "noche": {
+        "value": 87.0,
+        "low": 74.0,
+        "high": 100.0,
+        "spread": 26.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -143,39 +177,11 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 50
-      },
-      "tarde": {
-        "value": 100.0,
-        "low": 100.0,
-        "high": 100.0,
-        "spread": 0.0,
-        "n": 2,
-        "confidence": "media",
-        "disagree": false,
-        "sources": [
-          "Open-Meteo/ECMWF",
-          "Open-Meteo/GFS"
-        ],
-        "score": 98
-      },
-      "noche": {
-        "value": 94.5,
-        "low": 89.0,
-        "high": 100.0,
-        "spread": 11.0,
-        "n": 2,
-        "confidence": "media",
-        "disagree": false,
-        "sources": [
-          "Open-Meteo/ECMWF",
-          "Open-Meteo/GFS"
-        ],
-        "score": 87
+        "score": 69
       }
     },
-    "rain_peak_hour": 15,
-    "rain_peak_pct": 100.0,
+    "rain_peak_hour": 17,
+    "rain_peak_pct": 90.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -190,24 +196,24 @@
     "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 14.6,
-        "high": 20.0,
+        "low": 12.6,
+        "high": 21.6,
         "n": 3
       },
       "tarde": {
-        "low": 16.9,
-        "high": 22.3,
+        "low": 17.1,
+        "high": 23.2,
         "n": 3
       },
       "noche": {
-        "low": 14.3,
-        "high": 16.4,
+        "low": 13.6,
+        "high": 15.8,
         "n": 3
       }
     },
-    "score": 68,
-    "rain_score": 68,
-    "now_hour": 10,
+    "score": 70,
+    "rain_score": 64,
+    "now_hour": 16,
     "period_hours": {
       "mañana": [
         6,
@@ -224,7 +230,7 @@
     }
   },
   "air": {
-    "aqi": 57.0,
+    "aqi": 61.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -233,50 +239,50 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3468.37,
-    "valid_from": "2026-12-03",
-    "previous": 3490.6,
-    "change_abs": -22.230000000000018,
-    "change_pct": -0.636853263049333,
-    "avg30": 3384.4210526315787,
-    "vs_avg30_pct": 2.480452226922123,
+    "value": 3517.43,
+    "valid_from": "2026-12-04",
+    "previous": 3468.37,
+    "change_abs": 49.059999999999945,
+    "change_pct": 1.4144972998843823,
+    "avg30": 3391.0714999999996,
+    "vs_avg30_pct": 3.7262116118754878,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3440.083416,
+    "backup_value": 3469.772467,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 84,
-    "valid_until": "2026-12-03",
+    "score": 73,
+    "valid_until": "2026-12-04",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Pico y placa en Bogotá para este jueves 3 de diciembre: así opera la medida para particulares y taxis",
-      "link": "https://www.eltiempo.com/bogota/pico-y-placa-en-bogota-para-este-jueves-3-de-diciembre-asi-opera-la-medida-para-particulares-y-taxis-3606275",
+      "title": "Karol G en Bogotá: estas son las rutas de TransMilenio, los cierres viales y desvíos que tendrán los alrededores de El Campín durante los conciertos",
+      "link": "https://www.eltiempo.com/bogota/karol-g-en-bogota-estas-son-las-rutas-de-transmilenio-los-cierres-viales-y-desvios-que-tendran-los-alrededores-de-el-campin-durante-los-conciertos-3607035",
       "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "Para escapar del trancón, vehículo invadió una ciclorruta en el norte de Bogotá, pero vecinos no lo dejaron seguir",
-      "link": "https://www.semana.com/vehiculos/articulo/para-escapar-del-trancon-vehiculo-invadio-una-ciclorruta-en-el-norte-de-bogota-pero-vecinos-no-lo-dejaron-seguir/202659/",
+      "title": "¿Se levantará el pico y placa en Bogotá en diciembre? Secretaria de Movilidad anuncia cómo funcionarán las medidas para las festividades de fin de año",
+      "link": "https://www.eltiempo.com/bogota/se-levantara-el-pico-y-placa-en-bogota-en-diciembre-secretaria-de-movilidad-anuncia-como-funcionaran-las-medidas-para-las-festividades-de-fin-de-ano-3607074",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Bogotá refuerza la gestión en vías para Navidad y Fin de Año: planes Éxodo y Retorno, y mantienen pico y placa en diciembre",
+      "link": "https://www.semana.com/vehiculos/articulo/bogota-refuerza-la-gestion-en-vias-para-navidad-y-fin-de-ano-planes-exodo-y-retorno-y-mantienen-pico-y-placa-en-diciembre/202652/",
       "source": "Semana - Bogotá"
     },
     {
-      "title": "Julián Casablancas, vocalista de The Strokes, se quejó por durar más de dos horas en un trancón en Bogotá: “Necesitan carros voladores”",
-      "link": "https://www.infobae.com/colombia/2026/12/03/julian-casablancas-vocalista-de-the-strokes-se-quejo-por-durar-mas-de-dos-horas-en-un-trancon-en-bogota-necesitan-carros-voladores/",
+      "title": "Movilidad en Bogotá del 3 de diciembre: congestión afectó el centro y la salida por la calle 80; usuarios de TransMilenio, entre los más afectados",
+      "link": "https://www.infobae.com/colombia/2026/12/03/movilidad-en-bogota-en-vivo-hoy-3-de-diciembre-tres-incidentes-viales-afectan-el-transito-durante-la-manana-de-este-jueves/",
       "source": "Infobae Colombia"
-    },
-    {
-      "title": "Damas Gratis volverá a Bogotá en 2027, año y medio después de los disturbios en el Movistar Arena",
-      "link": "https://caracol.com.co/2026/12/03/damas-gratis-volvera-a-bogota-en-2027-ano-y-medio-despues-de-los-disturbios-en-el-movistar-arena/",
-      "source": "Caracol Radio"
     }
   ],
   "quote": {
-    "text": "No dejes que lo que no puedes hacer te impida hacer lo que sí puedes.",
-    "author": "John Wooden",
+    "text": "La vida es 10 % lo que me pasa y 90 % cómo reacciono a ello.",
+    "author": "Charles R. Swindoll",
     "origin": "local"
   }
 }
