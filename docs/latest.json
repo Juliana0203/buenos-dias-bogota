@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "name": "Juli",
-  "greeting": "¡Feliz sábado, Juli! Que cada hora de hoy sume a tus planes. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_29",
+  "greeting": "¡Arriba ese ánimo, Juli! Que tengas un domingo muy productivo. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_12",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,73 +10,37 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 95 % en la tarde (pico hacia las 16:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 96 % en la tarde (pico hacia las 18:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/vehiculos/articulo/alcaldia-galan-dio-detalles-sobre-el-vehiculo-que-cruzo-una-ciclorruta-en-el-norte-de-bogota-para-salir-de-un-trancon/202659/\">Alcaldía Galán dio detalles sobre el vehículo que cruzó una ciclorruta en el norte de Bogotá para salir de un trancón</a> (Semana - Bogotá).",
-        "detail": ""
-      },
-      {
-        "key": "uv_extreme",
-        "priority": 5,
-        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/nacion/bogota/articulo/tragedia-en-la-autopista-norte-genera-afectaciones-en-la-movilidad-a-la-altura-de-la-calle-197-autoridades-atienden-la-emergencia/202636/\">Tragedia en la Autopista Norte genera afectaciones en la movilidad a la altura de la calle 197; autoridades atienden la emergencia</a> (Semana - Bogotá).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 10 y 14 °C a 21 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html\">China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 68 %, lluvia 75 %, aire 60 %, TRM 68 %</i>"
+    "useful_line": "💡 Hoy: Clima: 13 °C a entre 15 y 20 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html\">China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 42 %, lluvia 69 %, aire 60 %, TRM 68 %</i>"
   },
   "summary": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "sent": "1",
-    "temp_min": "11.4",
-    "temp_max": "20.7",
-    "rain_prob": "95",
-    "aqi": "62",
+    "temp_min": "12.7",
+    "temp_max": "16.9",
+    "rain_prob": "98",
+    "aqi": "58",
     "trm": "3523.12",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_29"
+    "greeting_id": "gen_12"
   },
   "weather": {
     "temp": {
-      "value": 19.6,
-      "low": 17.8,
-      "high": 19.6,
-      "spread": 1.8000000000000007,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 74
-    },
-    "feels_like": {
-      "value": 18.4,
-      "low": 17.6,
-      "high": 18.6,
-      "spread": 1.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 90
-    },
-    "tmin": {
-      "value": 11.4,
-      "low": 10.3,
-      "high": 13.5,
-      "spread": 3.1999999999999993,
+      "value": 16.8,
+      "low": 14.5,
+      "high": 19.5,
+      "spread": 5.0,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -85,28 +49,58 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 68
+      "score": 42
+    },
+    "feels_like": {
+      "value": 16.2,
+      "low": 14.8,
+      "high": 18.6,
+      "spread": 3.8000000000000007,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 62
+    },
+    "tmin": {
+      "value": 12.7,
+      "low": 12.6,
+      "high": 13.9,
+      "spread": 1.3000000000000007,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 87
     },
     "tmax": {
-      "value": 20.7,
-      "low": 19.8,
-      "high": 22.3,
-      "spread": 2.5,
+      "value": 16.9,
+      "low": 14.6,
+      "high": 19.5,
+      "spread": 4.9,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 75
+      "score": 51
     },
     "wind_kmh": {
-      "value": 8.5,
-      "low": 5.6,
-      "high": 10.2,
-      "spread": 4.6,
+      "value": 6.2,
+      "low": 2.5,
+      "high": 7.9,
+      "spread": 5.4,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +109,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 91
+      "score": 89
     },
     "uv": {
-      "value": 8.4,
-      "low": 8.4,
-      "high": 8.4,
+      "value": 1.6,
+      "low": 1.6,
+      "high": 1.6,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,9 +126,23 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 8.5,
-        "low": 5.0,
-        "high": 12.0,
+        "value": 58.0,
+        "low": 27.0,
+        "high": 89.0,
+        "spread": 62.0,
+        "n": 2,
+        "confidence": "baja",
+        "disagree": true,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 50
+      },
+      "tarde": {
+        "value": 96.5,
+        "low": 93.0,
+        "high": 100.0,
         "spread": 7.0,
         "n": 2,
         "confidence": "media",
@@ -145,25 +153,11 @@
         ],
         "score": 92
       },
-      "tarde": {
-        "value": 95.0,
-        "low": 90.0,
-        "high": 100.0,
-        "spread": 10.0,
-        "n": 2,
-        "confidence": "media",
-        "disagree": false,
-        "sources": [
-          "Open-Meteo/ECMWF",
-          "Open-Meteo/GFS"
-        ],
-        "score": 88
-      },
       "noche": {
-        "value": 86.0,
-        "low": 75.0,
-        "high": 97.0,
-        "spread": 22.0,
+        "value": 97.5,
+        "low": 95.0,
+        "high": 100.0,
+        "spread": 5.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -171,42 +165,42 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 74
+        "score": 94
       }
     },
-    "rain_peak_hour": 16,
-    "rain_peak_pct": 95.0,
+    "rain_peak_hour": 18,
+    "rain_peak_pct": 97.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "media",
+    "confidence": "baja",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
     ],
-    "rain_confidence": "alta",
+    "rain_confidence": "baja",
     "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 11.4,
-        "high": 22.2,
+        "low": 13.2,
+        "high": 15.1,
         "n": 3
       },
       "tarde": {
-        "low": 17.3,
-        "high": 22.1,
+        "low": 15.7,
+        "high": 16.2,
         "n": 3
       },
       "noche": {
-        "low": 14.1,
-        "high": 16.4,
+        "low": 14.2,
+        "high": 15.6,
         "n": 3
       }
     },
-    "score": 68,
-    "rain_score": 75,
+    "score": 42,
+    "rain_score": 69,
     "now_hour": 15,
     "period_hours": {
       "mañana": [
@@ -224,7 +218,7 @@
     }
   },
   "air": {
-    "aqi": 62.0,
+    "aqi": 58.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -238,11 +232,11 @@
     "previous": 3517.43,
     "change_abs": null,
     "change_pct": null,
-    "avg30": 3405.4480000000003,
-    "vs_avg30_pct": 3.4554043990687733,
+    "avg30": 3415.145789473684,
+    "vs_avg30_pct": 3.1616281465675278,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3466.397837,
+    "backup_value": 3466.8307,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
@@ -254,18 +248,18 @@
   },
   "news": [
     {
-      "title": "Pico y placa en Navidad y Año Nuevo: Alcaldía de Bogotá confirmó cómo funcionará",
-      "link": "https://www.infobae.com/colombia/2026/12/05/pico-y-placa-en-navidad-y-ano-nuevo-alcaldia-de-bogota-confirmo-como-funcionara/",
-      "source": "Infobae Colombia"
+      "title": "Tragedia en la Autopista Norte genera afectaciones en la movilidad a la altura de la calle 197; autoridades atienden la emergencia",
+      "link": "https://www.semana.com/nacion/bogota/articulo/tragedia-en-la-autopista-norte-genera-afectaciones-en-la-movilidad-a-la-altura-de-la-calle-197-autoridades-atienden-la-emergencia/202636/",
+      "source": "Semana - Bogotá"
     },
     {
-      "title": "Alcaldía Galán dio detalles sobre el vehículo que cruzó una ciclorruta en el norte de Bogotá para salir de un trancón",
-      "link": "https://www.semana.com/vehiculos/articulo/alcaldia-galan-dio-detalles-sobre-el-vehiculo-que-cruzo-una-ciclorruta-en-el-norte-de-bogota-para-salir-de-un-trancon/202659/",
-      "source": "Semana - Bogotá"
+      "title": "Movilidad en Bogotá durante fiestas de fin de año: así serán el pico y placa y los controles",
+      "link": "https://www.elespectador.com/bogota/movilidad-en-bogota-durante-fiestas-de-fin-de-ano-asi-seran-el-pico-y-placa-y-los-controles/",
+      "source": "El Espectador"
     }
   ],
   "quote": {
-    "text": "Lo esencial es invisible a los ojos; solo se ve bien con el corazón.",
+    "text": "Fue el tiempo que dedicaste a tu rosa lo que la hizo tan importante.",
     "author": "Antoine de Saint-Exupéry",
     "origin": "local"
   }
