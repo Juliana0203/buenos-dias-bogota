@@ -1,61 +1,61 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "name": "Juli",
-  "greeting": "¡Arriba ese ánimo, Juli! Que tengas un domingo muy productivo. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_12",
+  "greeting": "Buenos días, Juli ☀️ Espero que hayas dormido muy bien. Dato: mañana es festivo (La Inmaculada Concepción). Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_00",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
       {
-        "key": "rain_outing",
-        "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 96 % en la tarde (pico hacia las 18:00).",
+        "key": "uv_extreme",
+        "priority": 5,
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
         "detail": ""
       },
       {
-        "key": "mobility_news",
-        "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/nacion/bogota/articulo/tragedia-en-la-autopista-norte-genera-afectaciones-en-la-movilidad-a-la-altura-de-la-calle-197-autoridades-atienden-la-emergencia/202636/\">Tragedia en la Autopista Norte genera afectaciones en la movilidad a la altura de la calle 197; autoridades atienden la emergencia</a> (Semana - Bogotá).",
+        "key": "holiday_tomorrow",
+        "priority": 7,
+        "headline": "📅 <b>Mañana es festivo:</b> La Inmaculada Concepción; tenlo presente para tus planes.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 13 °C a entre 15 y 20 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html\">China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 42 %, lluvia 69 %, aire 60 %, TRM 68 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a entre 18 y 22 °C, lleva chaqueta ligera, lluvia moderada (100 %) · buena noticia: <a href=\"https://news.un.org/feed/view/es/story/2026/12/1542256\">América Latina, en busca de su patrimonio perdido</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 63 %, lluvia 82 %, aire 60 %, TRM 86 %</i>"
   },
   "summary": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "sent": "1",
-    "temp_min": "12.7",
-    "temp_max": "16.9",
-    "rain_prob": "98",
-    "aqi": "58",
+    "temp_min": "12.0",
+    "temp_max": "18.7",
+    "rain_prob": "100",
+    "aqi": "53",
     "trm": "3523.12",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_12"
+    "greeting_id": "gen_00"
   },
   "weather": {
     "temp": {
-      "value": 16.8,
-      "low": 14.5,
-      "high": 19.5,
-      "spread": 5.0,
+      "value": 14.2,
+      "low": 12.6,
+      "high": 15.5,
+      "spread": 2.9000000000000004,
       "n": 3,
-      "confidence": "media",
-      "disagree": true,
+      "confidence": "alta",
+      "disagree": false,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 42
+      "score": 63
     },
     "feels_like": {
-      "value": 16.2,
-      "low": 14.8,
-      "high": 18.6,
-      "spread": 3.8000000000000007,
+      "value": 15.3,
+      "low": 12.6,
+      "high": 16.2,
+      "spread": 3.5999999999999996,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -64,13 +64,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 62
+      "score": 64
     },
     "tmin": {
-      "value": 12.7,
-      "low": 12.6,
-      "high": 13.9,
-      "spread": 1.3000000000000007,
+      "value": 12.0,
+      "low": 11.6,
+      "high": 14.4,
+      "spread": 2.8000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -79,13 +79,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 87
+      "score": 72
     },
     "tmax": {
-      "value": 16.9,
-      "low": 14.6,
-      "high": 19.5,
-      "spread": 4.9,
+      "value": 18.7,
+      "low": 18.3,
+      "high": 21.6,
+      "spread": 3.3000000000000007,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -94,13 +94,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 51
+      "score": 67
     },
     "wind_kmh": {
-      "value": 6.2,
-      "low": 2.5,
-      "high": 7.9,
-      "spread": 5.4,
+      "value": 0.4,
+      "low": 0.4,
+      "high": 4.6,
+      "spread": 4.199999999999999,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -109,12 +109,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 89
+      "score": 92
     },
     "uv": {
-      "value": 1.6,
-      "low": 1.6,
-      "high": 1.6,
+      "value": 8.0,
+      "low": 8.0,
+      "high": 8.0,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,10 +126,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 58.0,
-        "low": 27.0,
-        "high": 89.0,
-        "spread": 62.0,
+        "value": 63.5,
+        "low": 32.0,
+        "high": 95.0,
+        "spread": 63.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -140,10 +140,10 @@
         "score": 50
       },
       "tarde": {
-        "value": 96.5,
-        "low": 93.0,
+        "value": 100.0,
+        "low": 100.0,
         "high": 100.0,
-        "spread": 7.0,
+        "spread": 0.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -151,13 +151,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 92
+        "score": 98
       },
       "noche": {
-        "value": 97.5,
-        "low": 95.0,
+        "value": 100.0,
+        "low": 100.0,
         "high": 100.0,
-        "spread": 5.0,
+        "spread": 0.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -165,11 +165,11 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 94
+        "score": 98
       }
     },
-    "rain_peak_hour": 18,
-    "rain_peak_pct": 97.5,
+    "rain_peak_hour": 21,
+    "rain_peak_pct": 86.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -181,27 +181,27 @@
       "Open-Meteo/GFS"
     ],
     "rain_confidence": "baja",
-    "rain_note": "lluvia probable, aunque un modelo no la ve",
+    "rain_note": null,
     "feels_periods": {
       "mañana": {
-        "low": 13.2,
-        "high": 15.1,
+        "low": 13.4,
+        "high": 21.0,
         "n": 3
       },
       "tarde": {
-        "low": 15.7,
-        "high": 16.2,
+        "low": 15.8,
+        "high": 19.9,
         "n": 3
       },
       "noche": {
-        "low": 14.2,
+        "low": 15.1,
         "high": 15.6,
         "n": 3
       }
     },
-    "score": 42,
-    "rain_score": 69,
-    "now_hour": 15,
+    "score": 63,
+    "rain_score": 82,
+    "now_hour": 21,
     "period_hours": {
       "mañana": [
         6,
@@ -218,7 +218,7 @@
     }
   },
   "air": {
-    "aqi": 58.0,
+    "aqi": 53.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -230,37 +230,47 @@
     "value": 3523.12,
     "valid_from": "2026-12-05",
     "previous": 3517.43,
-    "change_abs": null,
-    "change_pct": null,
-    "avg30": 3415.145789473684,
-    "vs_avg30_pct": 3.1616281465675278,
+    "change_abs": 5.690000000000055,
+    "change_pct": 0.16176583471455167,
+    "avg30": 3425.5283333333336,
+    "vs_avg30_pct": 2.8489522540805017,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3466.8307,
+    "backup_value": 3498.011862,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
-    "confidence": "media",
-    "score": 68,
+    "confidence": "alta",
+    "score": 86,
     "valid_until": "2026-12-07",
-    "is_weekend_or_holiday": true
+    "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Tragedia en la Autopista Norte genera afectaciones en la movilidad a la altura de la calle 197; autoridades atienden la emergencia",
-      "link": "https://www.semana.com/nacion/bogota/articulo/tragedia-en-la-autopista-norte-genera-afectaciones-en-la-movilidad-a-la-altura-de-la-calle-197-autoridades-atienden-la-emergencia/202636/",
+      "title": "Movilidad en Bogotá del lunes 7 de diciembre: congestión en la troncal Caracas y la calle 80 generó demoras en TransMilenio, así estuvo el panorama",
+      "link": "https://www.infobae.com/colombia/2026/12/07/movilidad-en-bogota-en-vivo-hoy-7-de-diciembre-con-dos-choques-en-la-localidad-de-puente-aranda-inicia-la-jornada/",
+      "source": "Infobae Colombia"
+    },
+    {
+      "title": "¿Viaja en diciembre? Así será el plan de movilidad de Bogotá para fin de año",
+      "link": "https://www.elespectador.com/bogota/viaja-en-diciembre-asi-sera-el-plan-de-movilidad-de-bogota-para-fin-de-ano/",
+      "source": "El Espectador"
+    },
+    {
+      "title": "¿Hay pico y placa el 8 de diciembre? Estas serán las rotaciones en Bogotá, Medellín y Cali",
+      "link": "https://www.semana.com/vehiculos/articulo/hay-pico-y-placa-el-8-de-diciembre-estas-seran-las-rotaciones-en-bogota-medellin-y-cali/202638/",
       "source": "Semana - Bogotá"
     },
     {
-      "title": "Movilidad en Bogotá durante fiestas de fin de año: así serán el pico y placa y los controles",
-      "link": "https://www.elespectador.com/bogota/movilidad-en-bogota-durante-fiestas-de-fin-de-ano-asi-seran-el-pico-y-placa-y-los-controles/",
-      "source": "El Espectador"
+      "title": "Acueducto de Bogotá deberá responder por más de $75.000 millones tras fallo de responsabilidad fiscal de la Contraloría",
+      "link": "https://www.infobae.com/colombia/2026/12/07/acueducto-de-bogota-debera-responder-por-mas-de-75000-millones-tras-fallo-de-responsabilidad-fiscal-de-la-contraloria/",
+      "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "Fue el tiempo que dedicaste a tu rosa lo que la hizo tan importante.",
-    "author": "Antoine de Saint-Exupéry",
+    "text": "Vivir es lo más raro del mundo; la mayoría de la gente solo existe.",
+    "author": "Oscar Wilde",
     "origin": "local"
   }
 }
