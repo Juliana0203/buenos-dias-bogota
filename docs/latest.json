@@ -1,46 +1,40 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "name": "Juli",
-  "greeting": "Buenos días, Juli ☀️ Espero que hayas dormido muy bien. Dato: mañana es festivo (La Inmaculada Concepción). Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_00",
+  "greeting": "Buen martes, Juli. Que el día te sorprenda con algo bueno. Hoy es festivo (La Inmaculada Concepción): a disfrutar el descanso. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_22",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
       {
-        "key": "uv_extreme",
-        "priority": 5,
-        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
-        "detail": ""
-      },
-      {
-        "key": "holiday_tomorrow",
+        "key": "holiday_today",
         "priority": 7,
-        "headline": "📅 <b>Mañana es festivo:</b> La Inmaculada Concepción; tenlo presente para tus planes.",
+        "headline": "🎉 <b>Hoy es festivo en Colombia:</b> La Inmaculada Concepción.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 12 °C a entre 18 y 22 °C, lleva chaqueta ligera, lluvia moderada (100 %) · buena noticia: <a href=\"https://news.un.org/feed/view/es/story/2026/12/1542256\">América Latina, en busca de su patrimonio perdido</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 63 %, lluvia 82 %, aire 60 %, TRM 86 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 11 y 15 °C a 20 °C, lleva chaqueta ligera, lluvia moderada (100 %) · buena noticia: <a href=\"https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html\">Más de 500 tortugas gigantes regresan a su hábitat en dos islas de las Galápagos</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 65 %, lluvia 73 %, aire 60 %, TRM 96 %</i>"
   },
   "summary": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "sent": "1",
-    "temp_min": "12.0",
-    "temp_max": "18.7",
+    "temp_min": "13.8",
+    "temp_max": "19.8",
     "rain_prob": "100",
     "aqi": "53",
-    "trm": "3523.12",
+    "trm": "3490.52",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_00"
+    "greeting_id": "gen_22"
   },
   "weather": {
     "temp": {
-      "value": 14.2,
-      "low": 12.6,
-      "high": 15.5,
-      "spread": 2.9000000000000004,
+      "value": 15.6,
+      "low": 15.6,
+      "high": 16.4,
+      "spread": 0.7999999999999989,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -49,43 +43,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 63
+      "score": 84
     },
     "feels_like": {
-      "value": 15.3,
-      "low": 12.6,
-      "high": 16.2,
-      "spread": 3.5999999999999996,
+      "value": 15.8,
+      "low": 15.0,
+      "high": 16.8,
+      "spread": 1.8000000000000007,
       "n": 3,
-      "confidence": "media",
-      "disagree": true,
+      "confidence": "alta",
+      "disagree": false,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 64
+      "score": 82
     },
     "tmin": {
-      "value": 12.0,
-      "low": 11.6,
-      "high": 14.4,
-      "spread": 2.8000000000000007,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 72
-    },
-    "tmax": {
-      "value": 18.7,
-      "low": 18.3,
-      "high": 21.6,
-      "spread": 3.3000000000000007,
+      "value": 13.8,
+      "low": 11.4,
+      "high": 14.9,
+      "spread": 3.5,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -94,13 +73,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 67
+      "score": 65
     },
-    "wind_kmh": {
-      "value": 0.4,
-      "low": 0.4,
-      "high": 4.6,
-      "spread": 4.199999999999999,
+    "tmax": {
+      "value": 19.8,
+      "low": 17.6,
+      "high": 20.6,
+      "spread": 3.0,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -109,12 +88,27 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 92
+      "score": 70
+    },
+    "wind_kmh": {
+      "value": 6.9,
+      "low": 2.5,
+      "high": 7.7,
+      "spread": 5.2,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 90
     },
     "uv": {
-      "value": 8.0,
-      "low": 8.0,
-      "high": 8.0,
+      "value": 7.2,
+      "low": 7.2,
+      "high": 7.2,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,18 +120,18 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 63.5,
-        "low": 32.0,
-        "high": 95.0,
-        "spread": 63.0,
+        "value": 55.5,
+        "low": 49.0,
+        "high": 62.0,
+        "spread": 13.0,
         "n": 2,
-        "confidence": "baja",
-        "disagree": true,
+        "confidence": "media",
+        "disagree": false,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 50
+        "score": 84
       },
       "tarde": {
         "value": 100.0,
@@ -154,10 +148,10 @@
         "score": 98
       },
       "noche": {
-        "value": 100.0,
-        "low": 100.0,
+        "value": 99.5,
+        "low": 99.0,
         "high": 100.0,
-        "spread": 0.0,
+        "spread": 1.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -168,8 +162,8 @@
         "score": 98
       }
     },
-    "rain_peak_hour": 21,
-    "rain_peak_pct": 86.5,
+    "rain_peak_hour": 18,
+    "rain_peak_pct": 99.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -181,27 +175,27 @@
       "Open-Meteo/GFS"
     ],
     "rain_confidence": "baja",
-    "rain_note": null,
+    "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 13.4,
-        "high": 21.0,
+        "low": 14.8,
+        "high": 18.7,
         "n": 3
       },
       "tarde": {
-        "low": 15.8,
-        "high": 19.9,
+        "low": 16.2,
+        "high": 19.8,
         "n": 3
       },
       "noche": {
-        "low": 15.1,
-        "high": 15.6,
+        "low": 14.3,
+        "high": 15.8,
         "n": 3
       }
     },
-    "score": 63,
-    "rain_score": 82,
-    "now_hour": 21,
+    "score": 65,
+    "rain_score": 73,
+    "now_hour": 18,
     "period_hours": {
       "mañana": [
         6,
@@ -227,13 +221,13 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3523.12,
-    "valid_from": "2026-12-05",
-    "previous": 3517.43,
-    "change_abs": 5.690000000000055,
-    "change_pct": 0.16176583471455167,
-    "avg30": 3425.5283333333336,
-    "vs_avg30_pct": 2.8489522540805017,
+    "value": 3490.52,
+    "valid_from": "2026-12-08",
+    "previous": 3523.12,
+    "change_abs": null,
+    "change_pct": null,
+    "avg30": 3439.5666666666666,
+    "vs_avg30_pct": 1.481388159361161,
     "is_min30": false,
     "is_max30": false,
     "backup_value": 3498.011862,
@@ -242,9 +236,9 @@
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 86,
-    "valid_until": "2026-12-07",
-    "is_weekend_or_holiday": false
+    "score": 96,
+    "valid_until": "2026-12-09",
+    "is_weekend_or_holiday": true
   },
   "news": [
     {
@@ -253,24 +247,14 @@
       "source": "Infobae Colombia"
     },
     {
-      "title": "¿Viaja en diciembre? Así será el plan de movilidad de Bogotá para fin de año",
-      "link": "https://www.elespectador.com/bogota/viaja-en-diciembre-asi-sera-el-plan-de-movilidad-de-bogota-para-fin-de-ano/",
-      "source": "El Espectador"
-    },
-    {
-      "title": "¿Hay pico y placa el 8 de diciembre? Estas serán las rotaciones en Bogotá, Medellín y Cali",
-      "link": "https://www.semana.com/vehiculos/articulo/hay-pico-y-placa-el-8-de-diciembre-estas-seran-las-rotaciones-en-bogota-medellin-y-cali/202638/",
-      "source": "Semana - Bogotá"
-    },
-    {
-      "title": "Acueducto de Bogotá deberá responder por más de $75.000 millones tras fallo de responsabilidad fiscal de la Contraloría",
-      "link": "https://www.infobae.com/colombia/2026/12/07/acueducto-de-bogota-debera-responder-por-mas-de-75000-millones-tras-fallo-de-responsabilidad-fiscal-de-la-contraloria/",
-      "source": "Infobae Colombia"
+      "title": "Disturbios e intervención del Esmad marcaron la Noche de Velitas en La Perseverancia, en Bogotá",
+      "link": "https://caracol.com.co/2026/12/08/disturbios-e-intervencion-del-esmad-marcaron-la-noche-de-velitas-en-la-perseverancia-en-bogota/",
+      "source": "Caracol Radio"
     }
   ],
   "quote": {
-    "text": "Vivir es lo más raro del mundo; la mayoría de la gente solo existe.",
-    "author": "Oscar Wilde",
+    "text": "Ser culto es el único modo de ser libre.",
+    "author": "José Martí",
     "origin": "local"
   }
 }
