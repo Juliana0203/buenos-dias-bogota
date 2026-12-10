@@ -1,69 +1,39 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "name": "Juli",
-  "greeting": "Buen martes, Juli. Que el día te sorprenda con algo bueno. Hoy es festivo (La Inmaculada Concepción): a disfrutar el descanso. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_22",
+  "greeting": "¡Buenos días, Juli! Que hoy te rinda el día. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_02",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
       {
-        "key": "holiday_today",
-        "priority": 7,
-        "headline": "🎉 <b>Hoy es festivo en Colombia:</b> La Inmaculada Concepción.",
+        "key": "mobility_news",
+        "priority": 2,
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/residentes-de-teusaquillo-vuelven-a-protestar-por-eventos-masivos-y-reclaman-al-distrito-por-compromisos-pendientes-3608171\">Residentes de Teusaquillo vuelven a protestar por eventos masivos y reclaman al Distrito por compromisos pendientes</a> (El Tiempo - Bogotá) (+2 alerta(s) más).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 11 y 15 °C a 20 °C, lleva chaqueta ligera, lluvia moderada (100 %) · buena noticia: <a href=\"https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html\">Más de 500 tortugas gigantes regresan a su hábitat en dos islas de las Galápagos</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 65 %, lluvia 73 %, aire 60 %, TRM 96 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 11 y 14 °C a 20 °C, lleva chaqueta ligera, lluvia moderada (95 %) · buena noticia: <a href=\"https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html\">Más de 500 tortugas gigantes regresan a su hábitat en dos islas de las Galápagos</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 57 %, lluvia 72 %, aire 60 %, TRM 96 %</i>"
   },
   "summary": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "sent": "1",
-    "temp_min": "13.8",
-    "temp_max": "19.8",
-    "rain_prob": "100",
-    "aqi": "53",
+    "temp_min": "12.2",
+    "temp_max": "20.2",
+    "rain_prob": "98",
+    "aqi": "57",
     "trm": "3490.52",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_22"
+    "greeting_id": "gen_02"
   },
   "weather": {
     "temp": {
-      "value": 15.6,
-      "low": 15.6,
-      "high": 16.4,
-      "spread": 0.7999999999999989,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 84
-    },
-    "feels_like": {
-      "value": 15.8,
-      "low": 15.0,
-      "high": 16.8,
-      "spread": 1.8000000000000007,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 82
-    },
-    "tmin": {
       "value": 13.8,
-      "low": 11.4,
-      "high": 14.9,
+      "low": 12.3,
+      "high": 15.8,
       "spread": 3.5,
       "n": 3,
       "confidence": "media",
@@ -73,12 +43,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 65
+      "score": 57
     },
-    "tmax": {
-      "value": 19.8,
-      "low": 17.6,
-      "high": 20.6,
+    "feels_like": {
+      "value": 14.7,
+      "low": 11.9,
+      "high": 14.9,
       "spread": 3.0,
       "n": 3,
       "confidence": "alta",
@@ -90,11 +60,26 @@
       ],
       "score": 70
     },
-    "wind_kmh": {
-      "value": 6.9,
-      "low": 2.5,
-      "high": 7.7,
-      "spread": 5.2,
+    "tmin": {
+      "value": 12.2,
+      "low": 10.8,
+      "high": 14.0,
+      "spread": 3.1999999999999993,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 68
+    },
+    "tmax": {
+      "value": 20.2,
+      "low": 19.5,
+      "high": 20.9,
+      "spread": 1.3999999999999986,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -103,12 +88,27 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 90
+      "score": 86
+    },
+    "wind_kmh": {
+      "value": 5.3,
+      "low": 0.7,
+      "high": 7.1,
+      "spread": 6.3999999999999995,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 87
     },
     "uv": {
-      "value": 7.2,
-      "low": 7.2,
-      "high": 7.2,
+      "value": 7.35,
+      "low": 7.35,
+      "high": 7.35,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -120,10 +120,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 55.5,
-        "low": 49.0,
-        "high": 62.0,
-        "spread": 13.0,
+        "value": 28.0,
+        "low": 26.0,
+        "high": 30.0,
+        "spread": 4.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -131,13 +131,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 84
+        "score": 95
       },
       "tarde": {
-        "value": 100.0,
-        "low": 100.0,
+        "value": 97.5,
+        "low": 95.0,
         "high": 100.0,
-        "spread": 0.0,
+        "spread": 5.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -145,13 +145,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 98
+        "score": 94
       },
       "noche": {
-        "value": 99.5,
-        "low": 99.0,
+        "value": 95.0,
+        "low": 90.0,
         "high": 100.0,
-        "spread": 1.0,
+        "spread": 10.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -159,11 +159,11 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 98
+        "score": 88
       }
     },
-    "rain_peak_hour": 18,
-    "rain_peak_pct": 99.5,
+    "rain_peak_hour": 22,
+    "rain_peak_pct": 54.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -178,24 +178,24 @@
     "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 14.8,
-        "high": 18.7,
+        "low": 12.4,
+        "high": 21.4,
         "n": 3
       },
       "tarde": {
-        "low": 16.2,
-        "high": 19.8,
+        "low": 17.0,
+        "high": 19.3,
         "n": 3
       },
       "noche": {
-        "low": 14.3,
-        "high": 15.8,
+        "low": 14.4,
+        "high": 16.3,
         "n": 3
       }
     },
-    "score": 65,
-    "rain_score": 73,
-    "now_hour": 18,
+    "score": 57,
+    "rain_score": 72,
+    "now_hour": 22,
     "period_hours": {
       "mañana": [
         6,
@@ -212,7 +212,7 @@
     }
   },
   "air": {
-    "aqi": 53.0,
+    "aqi": 57.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -224,13 +224,13 @@
     "value": 3490.52,
     "valid_from": "2026-12-08",
     "previous": 3523.12,
-    "change_abs": null,
-    "change_pct": null,
+    "change_abs": -32.59999999999991,
+    "change_pct": -0.9253161970071956,
     "avg30": 3439.5666666666666,
     "vs_avg30_pct": 1.481388159361161,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3498.011862,
+    "backup_value": 3497.854643,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
@@ -238,22 +238,32 @@
     "confidence": "alta",
     "score": 96,
     "valid_until": "2026-12-09",
-    "is_weekend_or_holiday": true
+    "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Movilidad en Bogotá del lunes 7 de diciembre: congestión en la troncal Caracas y la calle 80 generó demoras en TransMilenio, así estuvo el panorama",
-      "link": "https://www.infobae.com/colombia/2026/12/07/movilidad-en-bogota-en-vivo-hoy-7-de-diciembre-con-dos-choques-en-la-localidad-de-puente-aranda-inicia-la-jornada/",
-      "source": "Infobae Colombia"
+      "title": "Residentes de Teusaquillo vuelven a protestar por eventos masivos y reclaman al Distrito por compromisos pendientes",
+      "link": "https://www.eltiempo.com/bogota/residentes-de-teusaquillo-vuelven-a-protestar-por-eventos-masivos-y-reclaman-al-distrito-por-compromisos-pendientes-3608171",
+      "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "Disturbios e intervención del Esmad marcaron la Noche de Velitas en La Perseverancia, en Bogotá",
-      "link": "https://caracol.com.co/2026/12/08/disturbios-e-intervencion-del-esmad-marcaron-la-noche-de-velitas-en-la-perseverancia-en-bogota/",
+      "title": "Marchas en Bogotá del 9 al 12 de diciembre: consulte las zonas y horarios de las movilizaciones",
+      "link": "https://caracol.com.co/2026/12/09/marchas-en-bogota-del-9-al-12-de-diciembre-consulte-las-zonas-y-horarios-de-las-movilizaciones/",
       "source": "Caracol Radio"
+    },
+    {
+      "title": "Así avanzan las obras de los puentes de la autopista Sur con avenida Bosa, que buscan aliviar los trancones en la salida de Bogotá",
+      "link": "https://www.eltiempo.com/bogota/asi-avanzan-las-obras-de-los-puentes-de-la-autopista-sur-con-avenida-bosa-que-buscan-aliviar-los-trancones-en-la-salida-de-bogota-3608090",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Movilidad en Bogotá del miércoles 9 de diciembre: siniestro vial afectó servicios de TransMilenio y la congestión generó demoras en varios sectores de la ciudad",
+      "link": "https://www.infobae.com/colombia/2026/12/09/movilidad-en-bogota-en-vivo-hoy-9-de-diciembre-tres-choques-afectan-la-circulacion-en-distintos-sectores-de-la-ciudad/",
+      "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "Ser culto es el único modo de ser libre.",
+    "text": "Honrar, honra.",
     "author": "José Martí",
     "origin": "local"
   }
