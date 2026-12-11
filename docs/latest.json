@@ -1,40 +1,46 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "name": "Juli",
-  "greeting": "¡Buenos días, Juli! Que hoy te rinda el día. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_02",
+  "greeting": "Buen viernes, Juli. Que el día te sorprenda con algo bueno. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_22",
   "relevance": {
     "triggered": true,
     "silent": false,
     "alerts": [
       {
+        "key": "rain_outing",
+        "priority": 1,
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 14:00).",
+        "detail": ""
+      },
+      {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/residentes-de-teusaquillo-vuelven-a-protestar-por-eventos-masivos-y-reclaman-al-distrito-por-compromisos-pendientes-3608171\">Residentes de Teusaquillo vuelven a protestar por eventos masivos y reclaman al Distrito por compromisos pendientes</a> (El Tiempo - Bogotá) (+2 alerta(s) más).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/metro-educacion-y-salud-las-grandes-apuestas-del-presupuesto-de-bogota-2027-por-42-65-billones-aprobado-en-el-concejo-3608080\">Metro, educación y salud: las grandes apuestas del presupuesto de Bogotá 2027 por $ 42,65 billones aprobado en el Concejo</a> (El Tiempo - Bogotá) (+1 alerta(s) más).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 11 y 14 °C a 20 °C, lleva chaqueta ligera, lluvia moderada (95 %) · buena noticia: <a href=\"https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html\">Más de 500 tortugas gigantes regresan a su hábitat en dos islas de las Galápagos</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 57 %, lluvia 72 %, aire 60 %, TRM 96 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 10 y 14 °C a 20 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://news.un.org/feed/view/es/story/2026/12/1542281\">La Conferencia sobre el agua logra compromisos por valor de 53.000 millones</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 53 %, lluvia 68 %, aire 60 %, TRM 89 %</i>"
   },
   "summary": {
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "sent": "1",
-    "temp_min": "12.2",
-    "temp_max": "20.2",
-    "rain_prob": "98",
-    "aqi": "57",
-    "trm": "3490.52",
+    "temp_min": "12.9",
+    "temp_max": "20.4",
+    "rain_prob": "100",
+    "aqi": "59",
+    "trm": "3530.93",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_02"
+    "greeting_id": "gen_22"
   },
   "weather": {
     "temp": {
-      "value": 13.8,
-      "low": 12.3,
-      "high": 15.8,
-      "spread": 3.5,
+      "value": 14.0,
+      "low": 11.1,
+      "high": 14.8,
+      "spread": 3.700000000000001,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -43,28 +49,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 57
+      "score": 55
     },
     "feels_like": {
-      "value": 14.7,
-      "low": 11.9,
-      "high": 14.9,
-      "spread": 3.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 70
-    },
-    "tmin": {
-      "value": 12.2,
-      "low": 10.8,
-      "high": 14.0,
-      "spread": 3.1999999999999993,
+      "value": 13.9,
+      "low": 10.5,
+      "high": 14.7,
+      "spread": 4.199999999999999,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -73,13 +64,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 68
+      "score": 58
+    },
+    "tmin": {
+      "value": 12.9,
+      "low": 9.7,
+      "high": 14.4,
+      "spread": 4.700000000000001,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 53
     },
     "tmax": {
-      "value": 20.2,
-      "low": 19.5,
-      "high": 20.9,
-      "spread": 1.3999999999999986,
+      "value": 20.4,
+      "low": 19.4,
+      "high": 21.5,
+      "spread": 2.1000000000000014,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -88,13 +94,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 86
+      "score": 79
     },
     "wind_kmh": {
-      "value": 5.3,
-      "low": 0.7,
-      "high": 7.1,
-      "spread": 6.3999999999999995,
+      "value": 5.1,
+      "low": 1.1,
+      "high": 5.9,
+      "spread": 4.800000000000001,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -103,12 +109,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 87
+      "score": 90
     },
     "uv": {
-      "value": 7.35,
-      "low": 7.35,
-      "high": 7.35,
+      "value": 7.9,
+      "low": 7.9,
+      "high": 7.9,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -120,24 +126,24 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 28.0,
-        "low": 26.0,
-        "high": 30.0,
-        "spread": 4.0,
+        "value": 51.0,
+        "low": 37.0,
+        "high": 65.0,
+        "spread": 28.0,
         "n": 2,
-        "confidence": "media",
-        "disagree": false,
+        "confidence": "baja",
+        "disagree": true,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 95
+        "score": 66
       },
       "tarde": {
-        "value": 97.5,
-        "low": 95.0,
+        "value": 100.0,
+        "low": 100.0,
         "high": 100.0,
-        "spread": 5.0,
+        "spread": 0.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -145,25 +151,25 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 94
+        "score": 98
       },
       "noche": {
-        "value": 95.0,
-        "low": 90.0,
+        "value": 87.0,
+        "low": 74.0,
         "high": 100.0,
-        "spread": 10.0,
+        "spread": 26.0,
         "n": 2,
-        "confidence": "media",
-        "disagree": false,
+        "confidence": "baja",
+        "disagree": true,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 88
+        "score": 69
       }
     },
-    "rain_peak_hour": 22,
-    "rain_peak_pct": 54.0,
+    "rain_peak_hour": 14,
+    "rain_peak_pct": 100.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -175,27 +181,27 @@
       "Open-Meteo/GFS"
     ],
     "rain_confidence": "baja",
-    "rain_note": "lluvia probable, aunque 2 modelos no la ven",
+    "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 12.4,
-        "high": 21.4,
+        "low": 13.5,
+        "high": 21.3,
         "n": 3
       },
       "tarde": {
         "low": 17.0,
-        "high": 19.3,
+        "high": 21.0,
         "n": 3
       },
       "noche": {
-        "low": 14.4,
-        "high": 16.3,
+        "low": 14.3,
+        "high": 16.6,
         "n": 3
       }
     },
-    "score": 57,
-    "rain_score": 72,
-    "now_hour": 22,
+    "score": 53,
+    "rain_score": 68,
+    "now_hour": 1,
     "period_hours": {
       "mañana": [
         6,
@@ -212,7 +218,7 @@
     }
   },
   "air": {
-    "aqi": 57.0,
+    "aqi": 59.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -221,49 +227,44 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3490.52,
-    "valid_from": "2026-12-08",
-    "previous": 3523.12,
-    "change_abs": -32.59999999999991,
-    "change_pct": -0.9253161970071956,
-    "avg30": 3439.5666666666666,
-    "vs_avg30_pct": 1.481388159361161,
+    "value": 3530.93,
+    "valid_from": "2026-12-11",
+    "previous": 3486.37,
+    "change_abs": 44.559999999999945,
+    "change_pct": 1.278120222466346,
+    "avg30": 3455.7694736842104,
+    "vs_avg30_pct": 2.1749288223111845,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3497.854643,
+    "backup_value": 3511.155037,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 96,
-    "valid_until": "2026-12-09",
+    "score": 89,
+    "valid_until": "2026-12-11",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Residentes de Teusaquillo vuelven a protestar por eventos masivos y reclaman al Distrito por compromisos pendientes",
-      "link": "https://www.eltiempo.com/bogota/residentes-de-teusaquillo-vuelven-a-protestar-por-eventos-masivos-y-reclaman-al-distrito-por-compromisos-pendientes-3608171",
+      "title": "Metro, educación y salud: las grandes apuestas del presupuesto de Bogotá 2027 por $ 42,65 billones aprobado en el Concejo",
+      "link": "https://www.eltiempo.com/bogota/metro-educacion-y-salud-las-grandes-apuestas-del-presupuesto-de-bogota-2027-por-42-65-billones-aprobado-en-el-concejo-3608080",
       "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "Marchas en Bogotá del 9 al 12 de diciembre: consulte las zonas y horarios de las movilizaciones",
-      "link": "https://caracol.com.co/2026/12/09/marchas-en-bogota-del-9-al-12-de-diciembre-consulte-las-zonas-y-horarios-de-las-movilizaciones/",
-      "source": "Caracol Radio"
+      "title": "Ciclovía Nocturna de diciembre en Bogotá: estas son las vías alternas para los conductores; hay 91 kilómetros habilitados desde las 6:00 p. m.",
+      "link": "https://www.infobae.com/colombia/2026/12/10/ciclovia-nocturna-de-diciembre-en-bogota-estas-son-las-vias-alternas-para-los-conductores-hay-91-kilometros-habilitados-desde-las-600-p-m/",
+      "source": "Infobae Colombia"
     },
     {
-      "title": "Así avanzan las obras de los puentes de la autopista Sur con avenida Bosa, que buscan aliviar los trancones en la salida de Bogotá",
-      "link": "https://www.eltiempo.com/bogota/asi-avanzan-las-obras-de-los-puentes-de-la-autopista-sur-con-avenida-bosa-que-buscan-aliviar-los-trancones-en-la-salida-de-bogota-3608090",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Movilidad en Bogotá del miércoles 9 de diciembre: siniestro vial afectó servicios de TransMilenio y la congestión generó demoras en varios sectores de la ciudad",
-      "link": "https://www.infobae.com/colombia/2026/12/09/movilidad-en-bogota-en-vivo-hoy-9-de-diciembre-tres-choques-afectan-la-circulacion-en-distintos-sectores-de-la-ciudad/",
+      "title": "Sumapaz entró en alerta por El Niño: la caída de lluvias amenaza el suministro de agua en 106 acueductos de Cundinamarca",
+      "link": "https://www.infobae.com/colombia/2026/12/10/sumapaz-entro-en-alerta-por-el-nino-la-caida-de-lluvias-amenaza-el-suministro-de-agua-en-106-acueductos-de-cundinamarca/",
       "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "Honrar, honra.",
+    "text": "La mejor manera de decir es hacer.",
     "author": "José Martí",
     "origin": "local"
   }
