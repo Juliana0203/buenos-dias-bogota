@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "name": "Juli",
-  "greeting": "Buen viernes, Juli. Que el día te sorprenda con algo bueno. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_22",
+  "greeting": "¡Feliz sábado, Juli! Que cada hora de hoy sume a tus planes. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_29",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -12,35 +12,29 @@
         "priority": 1,
         "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 14:00).",
         "detail": ""
-      },
-      {
-        "key": "mobility_news",
-        "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/metro-educacion-y-salud-las-grandes-apuestas-del-presupuesto-de-bogota-2027-por-42-65-billones-aprobado-en-el-concejo-3608080\">Metro, educación y salud: las grandes apuestas del presupuesto de Bogotá 2027 por $ 42,65 billones aprobado en el Concejo</a> (El Tiempo - Bogotá) (+1 alerta(s) más).",
-        "detail": ""
       }
     ],
     "useful_line": "💡 Hoy: Clima: entre 10 y 14 °C a 20 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://news.un.org/feed/view/es/story/2026/12/1542281\">La Conferencia sobre el agua logra compromisos por valor de 53.000 millones</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 53 %, lluvia 68 %, aire 60 %, TRM 89 %</i>"
+    "confidence_line": "<i>Confianza del dato: clima 54 %, lluvia 48 %, aire 60 %, TRM 98 %</i>"
   },
   "summary": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "sent": "1",
-    "temp_min": "12.9",
-    "temp_max": "20.4",
+    "temp_min": "12.7",
+    "temp_max": "19.8",
     "rain_prob": "100",
-    "aqi": "59",
-    "trm": "3530.93",
+    "aqi": "60",
+    "trm": "3507.07",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_22"
+    "greeting_id": "gen_29"
   },
   "weather": {
     "temp": {
-      "value": 14.0,
-      "low": 11.1,
-      "high": 14.8,
-      "spread": 3.700000000000001,
+      "value": 13.4,
+      "low": 10.9,
+      "high": 14.7,
+      "spread": 3.799999999999999,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -49,13 +43,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 55
+      "score": 54
     },
     "feels_like": {
-      "value": 13.9,
-      "low": 10.5,
-      "high": 14.7,
-      "spread": 4.199999999999999,
+      "value": 13.8,
+      "low": 10.1,
+      "high": 14.4,
+      "spread": 4.300000000000001,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -64,13 +58,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 58
+      "score": 57
     },
     "tmin": {
-      "value": 12.9,
-      "low": 9.7,
-      "high": 14.4,
-      "spread": 4.700000000000001,
+      "value": 12.7,
+      "low": 10.0,
+      "high": 13.9,
+      "spread": 3.9000000000000004,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -79,13 +73,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 53
+      "score": 61
     },
     "tmax": {
-      "value": 20.4,
-      "low": 19.4,
-      "high": 21.5,
-      "spread": 2.1000000000000014,
+      "value": 19.8,
+      "low": 18.7,
+      "high": 21.0,
+      "spread": 2.3000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -94,13 +88,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 79
+      "score": 77
     },
     "wind_kmh": {
-      "value": 5.1,
-      "low": 1.1,
-      "high": 5.9,
-      "spread": 4.800000000000001,
+      "value": 4.9,
+      "low": 0.4,
+      "high": 5.4,
+      "spread": 5.0,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -112,9 +106,9 @@
       "score": 90
     },
     "uv": {
-      "value": 7.9,
-      "low": 7.9,
-      "high": 7.9,
+      "value": 6.6,
+      "low": 6.6,
+      "high": 6.6,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,10 +120,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 51.0,
-        "low": 37.0,
-        "high": 65.0,
-        "spread": 28.0,
+        "value": 54.5,
+        "low": 36.0,
+        "high": 73.0,
+        "spread": 37.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -137,7 +131,7 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 66
+        "score": 56
       },
       "tarde": {
         "value": 100.0,
@@ -154,10 +148,10 @@
         "score": 98
       },
       "noche": {
-        "value": 87.0,
-        "low": 74.0,
+        "value": 70.5,
+        "low": 41.0,
         "high": 100.0,
-        "spread": 26.0,
+        "spread": 59.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -165,7 +159,7 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 69
+        "score": 50
       }
     },
     "rain_peak_hour": 14,
@@ -181,26 +175,26 @@
       "Open-Meteo/GFS"
     ],
     "rain_confidence": "baja",
-    "rain_note": "lluvia probable, aunque un modelo no la ve",
+    "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 13.5,
-        "high": 21.3,
+        "low": 12.6,
+        "high": 19.4,
         "n": 3
       },
       "tarde": {
-        "low": 17.0,
-        "high": 21.0,
+        "low": 15.9,
+        "high": 19.1,
         "n": 3
       },
       "noche": {
-        "low": 14.3,
-        "high": 16.6,
+        "low": 14.2,
+        "high": 15.7,
         "n": 3
       }
     },
-    "score": 53,
-    "rain_score": 68,
+    "score": 54,
+    "rain_score": 48,
     "now_hour": 1,
     "period_hours": {
       "mañana": [
@@ -218,7 +212,7 @@
     }
   },
   "air": {
-    "aqi": 59.0,
+    "aqi": 60.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -227,45 +221,29 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3530.93,
-    "valid_from": "2026-12-11",
-    "previous": 3486.37,
-    "change_abs": 44.559999999999945,
-    "change_pct": 1.278120222466346,
-    "avg30": 3455.7694736842104,
-    "vs_avg30_pct": 2.1749288223111845,
+    "value": 3507.07,
+    "valid_from": "2026-12-12",
+    "previous": 3530.93,
+    "change_abs": null,
+    "change_pct": null,
+    "avg30": 3466.8221052631575,
+    "vs_avg30_pct": 1.1609449090491353,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3511.155037,
+    "backup_value": 3505.652065,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 89,
-    "valid_until": "2026-12-11",
-    "is_weekend_or_holiday": false
+    "score": 98,
+    "valid_until": "2026-12-14",
+    "is_weekend_or_holiday": true
   },
-  "news": [
-    {
-      "title": "Metro, educación y salud: las grandes apuestas del presupuesto de Bogotá 2027 por $ 42,65 billones aprobado en el Concejo",
-      "link": "https://www.eltiempo.com/bogota/metro-educacion-y-salud-las-grandes-apuestas-del-presupuesto-de-bogota-2027-por-42-65-billones-aprobado-en-el-concejo-3608080",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Ciclovía Nocturna de diciembre en Bogotá: estas son las vías alternas para los conductores; hay 91 kilómetros habilitados desde las 6:00 p. m.",
-      "link": "https://www.infobae.com/colombia/2026/12/10/ciclovia-nocturna-de-diciembre-en-bogota-estas-son-las-vias-alternas-para-los-conductores-hay-91-kilometros-habilitados-desde-las-600-p-m/",
-      "source": "Infobae Colombia"
-    },
-    {
-      "title": "Sumapaz entró en alerta por El Niño: la caída de lluvias amenaza el suministro de agua en 106 acueductos de Cundinamarca",
-      "link": "https://www.infobae.com/colombia/2026/12/10/sumapaz-entro-en-alerta-por-el-nino-la-caida-de-lluvias-amenaza-el-suministro-de-agua-en-106-acueductos-de-cundinamarca/",
-      "source": "Infobae Colombia"
-    }
-  ],
+  "news": [],
   "quote": {
-    "text": "La mejor manera de decir es hacer.",
-    "author": "José Martí",
+    "text": "Las armas os han dado la independencia; solo las leyes os darán la libertad.",
+    "author": "Francisco de Paula Santander",
     "origin": "local"
   }
 }

@@ -46,3 +46,4 @@ date,sent,temp_min,temp_max,rain_prob,aqi,trm,confidence,sources,greeting_id
 2026-12-08,1,13.8,19.8,100,53,3490.52,baja,Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com,gen_22
 2026-12-09,1,12.2,20.2,98,57,3490.52,baja,Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com,gen_02
 2026-12-11,1,12.9,20.4,100,59,3530.93,baja,Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com,gen_22
+2026-12-12,1,12.7,19.8,100,60,3507.07,baja,Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com,gen_29
