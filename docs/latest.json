@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "name": "Juli",
-  "greeting": "¡Hola, Juli! Que este jueves traiga claridad y buenas noticias. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_08",
+  "greeting": "Buenos días, Juli. Viernes: aguanta un poquito más que ya se acerca el descanso. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "fri_01",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,7 +10,7 @@
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/vehiculos/articulo/accidente-entre-taxi-y-moto-provoca-bloqueos-en-bogota-y-complica-el-acceso-al-aeropuerto-el-dorado/202611/\">Accidente entre taxi y moto provoca bloqueos en Bogotá: complica el acceso al aeropuerto El Dorado</a> (Semana - Bogotá).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/camion-de-carga-se-volco-y-bloqueo-la-via-bogota-villavicencio-a-la-altura-de-guayabetal-3610316\">Camión de carga se volcó y bloqueó la vía Bogotá-Villavicencio a la altura de Guayabetal</a> (El Tiempo - Bogotá).",
         "detail": ""
       },
       {
@@ -26,27 +26,72 @@
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 12 °C a entre 21 y 24 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor, lluvia moderada (56 %) · buena noticia: <a href=\"https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-xml-mrss\">Recuperan chips de Nvidia robados con valor de cientos de millones</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 56 %, lluvia 45 %, aire 60 %, TRM 80 %</i>"
+    "useful_line": "💡 Hoy: Clima: 13 °C a entre 20 y 24 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor, lluvia moderada (56 %) · buena noticia: <a href=\"https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html\">El Bundestag aprueba una ley que impone ejercicios militares obligatorios a los reservistas alemanes</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 42 %, lluvia 35 %, aire 60 %, TRM 98 %</i>"
   },
   "summary": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "sent": "1",
-    "temp_min": "11.5",
-    "temp_max": "22.4",
+    "temp_min": "13.1",
+    "temp_max": "23.2",
     "rain_prob": "56",
-    "aqi": "68",
-    "trm": "3476.11",
+    "aqi": "71",
+    "trm": "3459.43",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_08"
+    "greeting_id": "fri_01"
   },
   "weather": {
     "temp": {
-      "value": 22.4,
-      "low": 20.5,
+      "value": 22.7,
+      "low": 18.9,
       "high": 24.1,
-      "spread": 3.6000000000000014,
+      "spread": 5.200000000000003,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 42
+    },
+    "feels_like": {
+      "value": 23.6,
+      "low": 20.6,
+      "high": 25.5,
+      "spread": 4.899999999999999,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 51
+    },
+    "tmin": {
+      "value": 13.1,
+      "low": 12.1,
+      "high": 14.4,
+      "spread": 2.3000000000000007,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 77
+    },
+    "tmax": {
+      "value": 23.2,
+      "low": 19.7,
+      "high": 24.1,
+      "spread": 4.400000000000002,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -57,56 +102,11 @@
       ],
       "score": 56
     },
-    "feels_like": {
-      "value": 23.4,
-      "low": 21.5,
-      "high": 24.5,
-      "spread": 3.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 70
-    },
-    "tmin": {
-      "value": 11.5,
-      "low": 10.2,
-      "high": 13.2,
-      "spread": 3.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 70
-    },
-    "tmax": {
-      "value": 22.4,
-      "low": 20.8,
-      "high": 24.4,
-      "spread": 3.599999999999998,
-      "n": 3,
-      "confidence": "media",
-      "disagree": true,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 64
-    },
     "wind_kmh": {
-      "value": 9.4,
-      "low": 7.6,
-      "high": 9.7,
-      "spread": 2.0999999999999996,
+      "value": 6.0,
+      "low": 5.4,
+      "high": 6.7,
+      "spread": 1.2999999999999998,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +115,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 96
+      "score": 97
     },
     "uv": {
-      "value": 8.9,
-      "low": 8.9,
-      "high": 8.9,
+      "value": 8.65,
+      "low": 8.65,
+      "high": 8.65,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,24 +132,24 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 1.5,
+        "value": 14.0,
         "low": 0.0,
-        "high": 3.0,
-        "spread": 3.0,
+        "high": 28.0,
+        "spread": 28.0,
         "n": 2,
-        "confidence": "media",
-        "disagree": false,
+        "confidence": "baja",
+        "disagree": true,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 96
+        "score": 66
       },
       "tarde": {
-        "value": 56.5,
-        "low": 15.0,
-        "high": 98.0,
-        "spread": 83.0,
+        "value": 54.0,
+        "low": 8.0,
+        "high": 100.0,
+        "spread": 92.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -160,10 +160,10 @@
         "score": 50
       },
       "noche": {
-        "value": 44.0,
-        "low": 4.0,
-        "high": 84.0,
-        "spread": 80.0,
+        "value": 55.5,
+        "low": 12.0,
+        "high": 99.0,
+        "spread": 87.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -174,8 +174,8 @@
         "score": 50
       }
     },
-    "rain_peak_hour": 16,
-    "rain_peak_pct": 55.5,
+    "rain_peak_hour": 18,
+    "rain_peak_pct": 55.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -190,24 +190,24 @@
     "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 11.7,
-        "high": 22.9,
+        "low": 13.5,
+        "high": 22.7,
         "n": 3
       },
       "tarde": {
-        "low": 18.8,
-        "high": 23.6,
+        "low": 17.8,
+        "high": 23.7,
         "n": 3
       },
       "noche": {
-        "low": 13.9,
-        "high": 17.8,
+        "low": 14.4,
+        "high": 16.9,
         "n": 3
       }
     },
-    "score": 56,
-    "rain_score": 45,
-    "now_hour": 13,
+    "score": 42,
+    "rain_score": 35,
+    "now_hour": 12,
     "period_hours": {
       "mañana": [
         6,
@@ -224,7 +224,7 @@
     }
   },
   "air": {
-    "aqi": 68.0,
+    "aqi": 71.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -233,50 +233,45 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3476.11,
-    "valid_from": "2026-12-17",
-    "previous": 3505.18,
-    "change_abs": -29.06999999999971,
-    "change_pct": -0.8293439994522309,
-    "avg30": 3486.7400000000002,
-    "vs_avg30_pct": -0.3048693048520999,
+    "value": 3459.43,
+    "valid_from": "2026-12-18",
+    "previous": 3476.11,
+    "change_abs": -16.68000000000029,
+    "change_pct": -0.47984672521871546,
+    "avg30": 3485.4395238095235,
+    "vs_avg30_pct": -0.7462336853601672,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3510.140399,
+    "backup_value": 3457.213285,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 80,
-    "valid_until": "2026-12-17",
+    "score": 98,
+    "valid_until": "2026-12-18",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Accidente entre taxi y moto provoca bloqueos en Bogotá: complica el acceso al aeropuerto El Dorado",
-      "link": "https://www.semana.com/vehiculos/articulo/accidente-entre-taxi-y-moto-provoca-bloqueos-en-bogota-y-complica-el-acceso-al-aeropuerto-el-dorado/202611/",
-      "source": "Semana - Bogotá"
+      "title": "Camión de carga se volcó y bloqueó la vía Bogotá-Villavicencio a la altura de Guayabetal",
+      "link": "https://www.eltiempo.com/bogota/camion-de-carga-se-volco-y-bloqueo-la-via-bogota-villavicencio-a-la-altura-de-guayabetal-3610316",
+      "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "Manifestación de motociclistas en el centro de Bogotá este miércoles 16 de diciembre: este es el punto afectado",
-      "link": "https://www.semana.com/vehiculos/articulo/manifestacion-de-motociclistas-en-el-centro-de-bogota-este-miercoles-16-de-diciembre-este-es-el-punto-afectado/202655/",
-      "source": "Semana - Bogotá"
+      "title": "Retiran bus de TransMilenio varado que provocó congestión vehicular en la troncal NQS de Bogotá este viernes 18 de diciembre: así avanza la movilidad",
+      "link": "https://www.eltiempo.com/bogota/reportan-congestion-vehicular-en-la-troncal-nqs-en-bogota-por-bus-de-transmilenio-varado-este-viernes-18-de-diciembre-hay-retrasos-en-los-recorridos-3610335",
+      "source": "El Tiempo - Bogotá"
     },
     {
-      "title": "TransMilenio reporta fallas en recargas manuales en estaciones y portales del sistema: hay demoras en el ingreso de pasajeros",
-      "link": "https://www.infobae.com/colombia/2026/12/17/transmilenio-reporta-fallas-en-recargas-manuales-en-estaciones-y-portales-del-sistema-hay-demoras-en-el-ingreso-de-pasajeros/",
-      "source": "Infobae Colombia"
-    },
-    {
-      "title": "Movilidad hoy: congestión en alrededores del Simón Bolívar por recibimiento de Santa Fe",
-      "link": "https://www.elespectador.com/bogota/movilidad-hoy-jueves-17-de-diciembre-asi-esta-el-trafico-en-las-principales-vias-de-bogota/",
-      "source": "El Espectador"
+      "title": "“En ferias no tendremos pico y placa”: Secretaría de Movilidad de Manizales",
+      "link": "https://caracol.com.co/2026/12/18/en-ferias-no-tendremos-pico-y-placa-sec-de-movilidad-de-manizales/",
+      "source": "Caracol Radio"
     }
   ],
   "quote": {
-    "text": "Nada te turbe, nada te espante; todo se pasa, la paciencia todo lo alcanza.",
-    "author": "Santa Teresa de Jesús",
+    "text": "La vida es sueño, y los sueños, sueños son.",
+    "author": "Pedro Calderón de la Barca",
     "origin": "local"
   }
 }
