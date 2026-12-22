@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "name": "Juli",
-  "greeting": "Arriba, Juli, hoy es lunes. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_01",
+  "greeting": "Buenos días, Juli. Que sea un día lleno de buen ánimo. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_05",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,43 +10,37 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 16:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 96 % en la tarde (pico hacia las 15:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/grave-accidente-en-el-km-1-de-la-via-bogota-siberia-deja-una-persona-fallecida-se-presenta-gran-congestion-vial-en-la-salida-de-la-calle-3611009\">Grave accidente en la vía Bogotá-Siberia deja una persona muerta: se presenta gran trancón y afectación en la movilidad en la salida de la calle 80</a> (El Tiempo - Bogotá) (+1 alerta(s) más).",
-        "detail": ""
-      },
-      {
-        "key": "trm_move",
-        "priority": 6,
-        "headline": "💵 <b>Movimiento en la TRM:</b> $3.445,69 por dólar (-0,40% vs. ayer, mínimo de 30 días).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.elespectador.com/bogota/bogota-pone-en-marcha-mas-de-3-000-paneles-solares-cuanta-energia-produciran/\">Bogotá pone en marcha más de 3.000 paneles solares. ¿Cuánta energía producirán?</a> (El Espectador).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 11 y 14 °C a 20 °C, lleva chaqueta ligera.",
-    "confidence_line": "<i>Confianza del dato: clima 64 %, lluvia 60 %, aire 60 %, TRM 92 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a 21 °C, lleva chaqueta ligera · TRM $3.405,82.",
+    "confidence_line": "<i>Confianza del dato: clima 71 %, lluvia 62 %, aire 60 %, TRM 91 %</i>"
   },
   "summary": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "sent": "1",
-    "temp_min": "11.3",
-    "temp_max": "20.5",
-    "rain_prob": "100",
-    "aqi": "64",
-    "trm": "3445.69",
+    "temp_min": "12.0",
+    "temp_max": "20.8",
+    "rain_prob": "96",
+    "aqi": "70",
+    "trm": "3405.82",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_01"
+    "greeting_id": "gen_05"
   },
   "weather": {
     "temp": {
-      "value": 19.7,
-      "low": 19.0,
-      "high": 20.9,
-      "spread": 1.8999999999999986,
+      "value": 19.9,
+      "low": 19.3,
+      "high": 21.4,
+      "spread": 2.099999999999998,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -55,28 +49,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 73
+      "score": 71
     },
     "feels_like": {
-      "value": 18.4,
-      "low": 17.7,
-      "high": 20.5,
-      "spread": 2.8000000000000007,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 72
-    },
-    "tmin": {
-      "value": 11.3,
-      "low": 10.6,
-      "high": 14.2,
-      "spread": 3.5999999999999996,
+      "value": 19.2,
+      "low": 18.0,
+      "high": 21.7,
+      "spread": 3.6999999999999993,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -85,13 +64,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 64
+      "score": 63
+    },
+    "tmin": {
+      "value": 12.0,
+      "low": 11.8,
+      "high": 14.0,
+      "spread": 2.1999999999999993,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 78
     },
     "tmax": {
-      "value": 20.5,
-      "low": 19.0,
-      "high": 21.6,
-      "spread": 2.6000000000000014,
+      "value": 20.8,
+      "low": 19.9,
+      "high": 21.8,
+      "spread": 1.9000000000000021,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -100,13 +94,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 74
+      "score": 81
     },
     "wind_kmh": {
-      "value": 8.9,
-      "low": 5.9,
-      "high": 11.0,
-      "spread": 5.1,
+      "value": 7.6,
+      "low": 6.6,
+      "high": 9.7,
+      "spread": 3.0999999999999996,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +109,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 90
+      "score": 94
     },
     "uv": {
-      "value": 6.65,
-      "low": 6.65,
-      "high": 6.65,
+      "value": 7.6,
+      "low": 7.6,
+      "high": 7.6,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,10 +126,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 33.0,
-        "low": 30.0,
-        "high": 36.0,
-        "spread": 6.0,
+        "value": 25.5,
+        "low": 22.0,
+        "high": 29.0,
+        "spread": 7.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -143,13 +137,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 93
+        "score": 92
       },
       "tarde": {
-        "value": 100.0,
-        "low": 100.0,
-        "high": 100.0,
-        "spread": 0.0,
+        "value": 96.0,
+        "low": 94.0,
+        "high": 98.0,
+        "spread": 4.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -157,13 +151,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 98
+        "score": 95
       },
       "noche": {
-        "value": 73.0,
-        "low": 46.0,
-        "high": 100.0,
-        "spread": 54.0,
+        "value": 58.5,
+        "low": 41.0,
+        "high": 76.0,
+        "spread": 35.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -171,11 +165,11 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 50
+        "score": 58
       }
     },
-    "rain_peak_hour": 16,
-    "rain_peak_pct": 93.0,
+    "rain_peak_hour": 15,
+    "rain_peak_pct": 94.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -190,24 +184,24 @@
     "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 11.8,
-        "high": 19.9,
+        "low": 12.5,
+        "high": 20.8,
         "n": 3
       },
       "tarde": {
-        "low": 17.2,
-        "high": 19.1,
+        "low": 17.8,
+        "high": 19.9,
         "n": 3
       },
       "noche": {
-        "low": 14.3,
+        "low": 12.5,
         "high": 16.4,
         "n": 3
       }
     },
-    "score": 64,
-    "rain_score": 60,
-    "now_hour": 16,
+    "score": 71,
+    "rain_score": 62,
+    "now_hour": 14,
     "period_hours": {
       "mañana": [
         6,
@@ -224,7 +218,7 @@
     }
   },
   "air": {
-    "aqi": 64.0,
+    "aqi": 70.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -233,50 +227,40 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3445.69,
-    "valid_from": "2026-12-19",
-    "previous": 3459.43,
-    "change_abs": -13.739999999999782,
-    "change_pct": -0.3971752571955433,
-    "avg30": 3504.647894736842,
-    "vs_avg30_pct": -1.6822772645829192,
+    "value": 3405.82,
+    "valid_from": "2026-12-22",
+    "previous": 3445.69,
+    "change_abs": -39.86999999999989,
+    "change_pct": -1.1570977075709044,
+    "avg30": 3501.695263157895,
+    "vs_avg30_pct": -2.7379670688828837,
     "is_min30": true,
     "is_max30": false,
-    "backup_value": 3458.921718,
+    "backup_value": 3421.164343,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 92,
-    "valid_until": "2026-12-21",
+    "score": 91,
+    "valid_until": "2026-12-22",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Grave accidente en la vía Bogotá-Siberia deja una persona muerta: se presenta gran trancón y afectación en la movilidad en la salida de la calle 80",
-      "link": "https://www.eltiempo.com/bogota/grave-accidente-en-el-km-1-de-la-via-bogota-siberia-deja-una-persona-fallecida-se-presenta-gran-congestion-vial-en-la-salida-de-la-calle-3611009",
-      "source": "El Tiempo - Bogotá"
+      "title": "Medidas de movilidad en Navidad y Año Nuevo 2026: así funcionará pico y placa en Bogotá, Medellín, Cali y otras ciudades del país",
+      "link": "https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195",
+      "source": "El Tiempo - Colombia"
     },
     {
-      "title": "Obras del metro de Bogotá: cerraron la autopista Norte con calle 80 hasta enero de 2027; conozca los desvíos autorizados",
-      "link": "https://www.eltiempo.com/bogota/obras-del-metro-de-bogota-cerraron-la-autopista-norte-con-calle-80-hasta-enero-de-2027-conozca-los-desvios-autorizados-3610963",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Estafa con el pico y placa solidario: estas son las 45 páginas web con las que una banda robó a conductores bogotanos",
-      "link": "https://www.eltiempo.com/bogota/estafa-con-el-pico-y-placa-solidario-estas-son-las-45-paginas-web-con-las-que-una-banda-robo-a-conductores-bogotanos-3611022",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Navidad en Bogotá y Cundinamarca: a qué hora viajar y cambios en la movilidad del 24 al 27",
-      "link": "https://www.elespectador.com/bogota/navidad-en-bogota-y-cundinamarca-a-que-hora-viajar-y-cambios-en-la-movilidad-del-24-al-27/",
+      "title": "Bogotá pone en marcha más de 3.000 paneles solares. ¿Cuánta energía producirán?",
+      "link": "https://www.elespectador.com/bogota/bogota-pone-en-marcha-mas-de-3-000-paneles-solares-cuanta-energia-produciran/",
       "source": "El Espectador"
     }
   ],
   "quote": {
-    "text": "El corazón tiene razones que la razón no entiende.",
-    "author": "Blaise Pascal",
+    "text": "La verdadera sabiduría está en reconocer la propia ignorancia.",
+    "author": "Sócrates",
     "origin": "local"
   }
 }
