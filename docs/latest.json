@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "name": "Juli",
-  "greeting": "Buenos días, Juli. Que sea un día lleno de buen ánimo. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "gen_05",
+  "greeting": "Hola, Juli, buen día. Aquí va tu resumen para salir tranquila a la calle. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "gen_03",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -16,31 +16,49 @@
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.elespectador.com/bogota/bogota-pone-en-marcha-mas-de-3-000-paneles-solares-cuanta-energia-produciran/\">Bogotá pone en marcha más de 3.000 paneles solares. ¿Cuánta energía producirán?</a> (El Espectador).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/nacion/bogota/articulo/metro-de-bogota-tendra-dos-cierres-de-30-horas-en-plena-temporada-de-navidad-y-ano-nuevo-ojo-a-las-fechas/202620/\">Metro de Bogotá tendrá dos cierres de 30 horas en plena temporada de Navidad y Año Nuevo: ojo a las fechas</a> (Semana - Bogotá) (+1 alerta(s) más).",
+        "detail": ""
+      },
+      {
+        "key": "feels_extreme_hot",
+        "priority": 4,
+        "headline": "🌡️ <b>Calor inusual en Bogotá:</b> sensación térmica de hasta 23 °C; usa ropa fresca e hidrátate.",
+        "detail": ""
+      },
+      {
+        "key": "uv_extreme",
+        "priority": 5,
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 9; indispensable bloqueador solar.",
+        "detail": ""
+      },
+      {
+        "key": "trm_move",
+        "priority": 6,
+        "headline": "💵 <b>Movimiento en la TRM:</b> $3.472,70 por dólar (+1,96% vs. ayer).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 12 °C a 21 °C, lleva chaqueta ligera · TRM $3.405,82.",
-    "confidence_line": "<i>Confianza del dato: clima 71 %, lluvia 62 %, aire 60 %, TRM 91 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html\">Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 75 %, lluvia 58 %, aire 60 %, TRM 85 %</i>"
   },
   "summary": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "sent": "1",
-    "temp_min": "12.0",
-    "temp_max": "20.8",
+    "temp_min": "11.6",
+    "temp_max": "21.5",
     "rain_prob": "96",
-    "aqi": "70",
-    "trm": "3405.82",
+    "aqi": "74",
+    "trm": "3472.70",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_05"
+    "greeting_id": "gen_03"
   },
   "weather": {
     "temp": {
-      "value": 19.9,
-      "low": 19.3,
-      "high": 21.4,
-      "spread": 2.099999999999998,
+      "value": 21.5,
+      "low": 20.8,
+      "high": 21.5,
+      "spread": 0.6999999999999993,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -49,28 +67,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 71
+      "score": 85
     },
     "feels_like": {
-      "value": 19.2,
-      "low": 18.0,
-      "high": 21.7,
-      "spread": 3.6999999999999993,
-      "n": 3,
-      "confidence": "media",
-      "disagree": true,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 63
-    },
-    "tmin": {
-      "value": 12.0,
-      "low": 11.8,
-      "high": 14.0,
-      "spread": 2.1999999999999993,
+      "value": 20.2,
+      "low": 19.6,
+      "high": 22.0,
+      "spread": 2.3999999999999986,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -79,13 +82,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 78
+      "score": 76
+    },
+    "tmin": {
+      "value": 11.6,
+      "low": 11.2,
+      "high": 13.7,
+      "spread": 2.5,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 75
     },
     "tmax": {
-      "value": 20.8,
-      "low": 19.9,
-      "high": 21.8,
-      "spread": 1.9000000000000021,
+      "value": 21.5,
+      "low": 20.8,
+      "high": 22.7,
+      "spread": 1.8999999999999986,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -97,10 +115,10 @@
       "score": 81
     },
     "wind_kmh": {
-      "value": 7.6,
-      "low": 6.6,
-      "high": 9.7,
-      "spread": 3.0999999999999996,
+      "value": 10.0,
+      "low": 8.6,
+      "high": 12.5,
+      "spread": 3.9000000000000004,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -109,12 +127,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 94
+      "score": 92
     },
     "uv": {
-      "value": 7.6,
-      "low": 7.6,
-      "high": 7.6,
+      "value": 8.7,
+      "low": 8.7,
+      "high": 8.7,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,10 +144,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 25.5,
-        "low": 22.0,
-        "high": 29.0,
-        "spread": 7.0,
+        "value": 33.0,
+        "low": 29.0,
+        "high": 37.0,
+        "spread": 8.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -137,13 +155,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 92
+        "score": 90
       },
       "tarde": {
-        "value": 96.0,
-        "low": 94.0,
+        "value": 95.5,
+        "low": 93.0,
         "high": 98.0,
-        "spread": 4.0,
+        "spread": 5.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -151,13 +169,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 95
+        "score": 94
       },
       "noche": {
-        "value": 58.5,
-        "low": 41.0,
-        "high": 76.0,
-        "spread": 35.0,
+        "value": 63.0,
+        "low": 29.0,
+        "high": 97.0,
+        "spread": 68.0,
         "n": 2,
         "confidence": "baja",
         "disagree": true,
@@ -165,11 +183,11 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 58
+        "score": 50
       }
     },
     "rain_peak_hour": 15,
-    "rain_peak_pct": 94.5,
+    "rain_peak_pct": 88.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
@@ -184,23 +202,23 @@
     "rain_note": "lluvia probable, aunque 2 modelos no la ven",
     "feels_periods": {
       "mañana": {
-        "low": 12.5,
-        "high": 20.8,
+        "low": 11.8,
+        "high": 20.0,
         "n": 3
       },
       "tarde": {
-        "low": 17.8,
-        "high": 19.9,
+        "low": 18.1,
+        "high": 23.1,
         "n": 3
       },
       "noche": {
-        "low": 12.5,
-        "high": 16.4,
+        "low": 14.0,
+        "high": 17.1,
         "n": 3
       }
     },
-    "score": 71,
-    "rain_score": 62,
+    "score": 75,
+    "rain_score": 58,
     "now_hour": 14,
     "period_hours": {
       "mañana": [
@@ -218,7 +236,7 @@
     }
   },
   "air": {
-    "aqi": 70.0,
+    "aqi": 74.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -227,40 +245,50 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3405.82,
-    "valid_from": "2026-12-22",
-    "previous": 3445.69,
-    "change_abs": -39.86999999999989,
-    "change_pct": -1.1570977075709044,
-    "avg30": 3501.695263157895,
-    "vs_avg30_pct": -2.7379670688828837,
-    "is_min30": true,
+    "value": 3472.7,
+    "valid_from": "2026-12-23",
+    "previous": 3405.82,
+    "change_abs": 66.87999999999965,
+    "change_pct": 1.9636974355661676,
+    "avg30": 3500.2455,
+    "vs_avg30_pct": -0.7869590861555331,
+    "is_min30": false,
     "is_max30": false,
-    "backup_value": 3421.164343,
+    "backup_value": 3446.080458,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 91,
-    "valid_until": "2026-12-22",
+    "score": 85,
+    "valid_until": "2026-12-23",
     "is_weekend_or_holiday": false
   },
   "news": [
     {
-      "title": "Medidas de movilidad en Navidad y Año Nuevo 2026: así funcionará pico y placa en Bogotá, Medellín, Cali y otras ciudades del país",
-      "link": "https://www.eltiempo.com/colombia/medidas-de-movilidad-en-navidad-y-ano-nuevo-2026-asi-cambia-el-transito-en-bogota-medellin-cali-y-otras-principales-ciudades-del-pais-3611195",
-      "source": "El Tiempo - Colombia"
+      "title": "Pico y placa solidario en Navidad: Secretaría de Movilidad pide hacer el trámite con anticipación y evitar fraudes",
+      "link": "https://www.semana.com/vehiculos/articulo/pico-y-placa-solidario-en-navidad-secretaria-de-movilidad-pide-hacer-el-tramite-con-anticipacion-y-evitar-fraudes/202638/",
+      "source": "Semana - Bogotá"
     },
     {
-      "title": "Bogotá pone en marcha más de 3.000 paneles solares. ¿Cuánta energía producirán?",
-      "link": "https://www.elespectador.com/bogota/bogota-pone-en-marcha-mas-de-3-000-paneles-solares-cuanta-energia-produciran/",
-      "source": "El Espectador"
+      "title": "Metro de Bogotá tendrá dos cierres de 30 horas en plena temporada de Navidad y Año Nuevo: ojo a las fechas",
+      "link": "https://www.semana.com/nacion/bogota/articulo/metro-de-bogota-tendra-dos-cierres-de-30-horas-en-plena-temporada-de-navidad-y-ano-nuevo-ojo-a-las-fechas/202620/",
+      "source": "Semana - Bogotá"
+    },
+    {
+      "title": "Metro de Bogotá anuncia dos cierres de 30 horas en la avenida NQS: conozca las fechas, los horarios y los desvíos",
+      "link": "https://www.eltiempo.com/bogota/metro-de-bogota-anuncia-dos-cierres-de-30-horas-en-la-avenida-nqs-conozca-las-fechas-los-horarios-y-los-desvios-3611434",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "¿Habrá pico y placa en Bogotá este jueves 24 de diciembre? Así funcionará la restricción en Navidad",
+      "link": "https://www.eltiempo.com/bogota/tambien-se-levantara-el-pico-y-placa-en-bogota-este-jueves-24-de-diciembre-3611530",
+      "source": "El Tiempo - Bogotá"
     }
   ],
   "quote": {
-    "text": "La verdadera sabiduría está en reconocer la propia ignorancia.",
-    "author": "Sócrates",
+    "text": "La medida del amor es amar sin medida.",
+    "author": "San Agustín",
     "origin": "local"
   }
 }
