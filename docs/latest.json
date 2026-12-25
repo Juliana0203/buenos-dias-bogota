@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "name": "Juli",
-  "greeting": "Buen día, Juli. Miremos cómo amanece Bogotá este jueves. Dato: mañana es festivo (Navidad). Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_30",
+  "greeting": "Hola, Juli, buen día. Aquí va tu resumen para salir tranquila a la calle. Hoy es festivo (Navidad): a disfrutar el descanso. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_03",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,13 +10,13 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 89 % en la tarde (pico hacia las 17:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 96 % en la tarde (pico hacia las 16:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://caracol.com.co/2026/12/24/manifestaciones-en-el-centro-de-bogota-afectan-operacion-de-transmilenio/\">Manifestaciones en el centro de Bogotá afectan operación de TransMilenio</a> (Caracol Radio).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/vehiculos/articulo/trancones-por-obras-en-la-autopista-norte-estos-son-los-cierres-y-desvios-en-la-calle-170-desde-el-26-de-diciembre/202615/\">¿Trancones por obras en la Autopista Norte? Estos son los cierres y desvíos en la calle 170 desde el 26 de diciembre</a> (Semana - Bogotá).",
         "detail": ""
       },
       {
@@ -32,63 +32,33 @@
         "detail": ""
       },
       {
-        "key": "holiday_tomorrow",
+        "key": "holiday_today",
         "priority": 7,
-        "headline": "📅 <b>Mañana es festivo:</b> Navidad; tenlo presente para tus planes.",
+        "headline": "🎉 <b>Hoy es festivo en Colombia:</b> Navidad.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: entre 10 y 14 °C a entre 20 y 24 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html\">Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 64 %, lluvia 64 %, aire 60 %, TRM 83 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 11 y 14 °C a entre 21 y 24 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&amp;at_campaign=rss\">La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 58 %, lluvia 67 %, aire 60 %, TRM 78 %</i>"
   },
   "summary": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "sent": "1",
-    "temp_min": "10.5",
-    "temp_max": "22.3",
-    "rain_prob": "89",
-    "aqi": "69",
-    "trm": "3450.90",
+    "temp_min": "11.2",
+    "temp_max": "23.0",
+    "rain_prob": "96",
+    "aqi": "84",
+    "trm": "3386.60",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_30"
+    "greeting_id": "gen_03"
   },
   "weather": {
     "temp": {
-      "value": 21.6,
-      "low": 20.3,
-      "high": 22.3,
-      "spread": 2.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 72
-    },
-    "feels_like": {
-      "value": 20.9,
-      "low": 19.9,
-      "high": 22.7,
-      "spread": 2.8000000000000007,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 72
-    },
-    "tmin": {
-      "value": 10.5,
-      "low": 10.4,
-      "high": 14.0,
-      "spread": 3.5999999999999996,
+      "value": 23.0,
+      "low": 20.6,
+      "high": 24.0,
+      "spread": 3.3999999999999986,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -97,12 +67,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 64
+      "score": 58
     },
-    "tmax": {
-      "value": 22.3,
-      "low": 20.4,
-      "high": 23.7,
+    "feels_like": {
+      "value": 22.9,
+      "low": 20.5,
+      "high": 23.8,
       "spread": 3.3000000000000007,
       "n": 3,
       "confidence": "media",
@@ -114,11 +84,41 @@
       ],
       "score": 67
     },
+    "tmin": {
+      "value": 11.2,
+      "low": 10.9,
+      "high": 14.3,
+      "spread": 3.4000000000000004,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 66
+    },
+    "tmax": {
+      "value": 23.0,
+      "low": 20.8,
+      "high": 24.0,
+      "spread": 3.1999999999999993,
+      "n": 3,
+      "confidence": "media",
+      "disagree": true,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 68
+    },
     "wind_kmh": {
-      "value": 8.4,
-      "low": 7.2,
-      "high": 10.2,
-      "spread": 2.999999999999999,
+      "value": 6.5,
+      "low": 5.7,
+      "high": 18.2,
+      "spread": 12.5,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -127,7 +127,7 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 94
+      "score": 75
     },
     "uv": {
       "value": 8.85,
@@ -144,10 +144,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 11.0,
-        "low": 0.0,
-        "high": 22.0,
-        "spread": 22.0,
+        "value": 7.5,
+        "low": 4.0,
+        "high": 11.0,
+        "spread": 7.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -155,13 +155,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 74
+        "score": 92
       },
       "tarde": {
-        "value": 89.0,
-        "low": 78.0,
+        "value": 96.0,
+        "low": 92.0,
         "high": 100.0,
-        "spread": 22.0,
+        "spread": 8.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -169,57 +169,57 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 74
+        "score": 90
       },
       "noche": {
-        "value": 89.0,
-        "low": 78.0,
+        "value": 73.0,
+        "low": 46.0,
         "high": 100.0,
-        "spread": 22.0,
+        "spread": 54.0,
         "n": 2,
-        "confidence": "media",
-        "disagree": false,
+        "confidence": "baja",
+        "disagree": true,
         "sources": [
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 74
+        "score": 50
       }
     },
-    "rain_peak_hour": 17,
-    "rain_peak_pct": 89.0,
+    "rain_peak_hour": 16,
+    "rain_peak_pct": 96.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "media",
+    "confidence": "baja",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
     ],
-    "rain_confidence": "alta",
+    "rain_confidence": "baja",
     "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 10.7,
-        "high": 22.7,
+        "low": 11.6,
+        "high": 22.8,
         "n": 3
       },
       "tarde": {
-        "low": 18.6,
-        "high": 23.8,
+        "low": 17.3,
+        "high": 23.5,
         "n": 3
       },
       "noche": {
-        "low": 13.0,
-        "high": 17.6,
+        "low": 14.9,
+        "high": 16.3,
         "n": 3
       }
     },
-    "score": 64,
-    "rain_score": 64,
-    "now_hour": 14,
+    "score": 58,
+    "rain_score": 67,
+    "now_hour": 13,
     "period_hours": {
       "mañana": [
         6,
@@ -236,7 +236,7 @@
     }
   },
   "air": {
-    "aqi": 69.0,
+    "aqi": 84.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -245,50 +245,50 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3450.9,
-    "valid_from": "2026-12-24",
-    "previous": 3472.7,
-    "change_abs": -21.799999999999727,
-    "change_pct": -0.6277536211017285,
-    "avg30": 3497.8957142857143,
-    "vs_avg30_pct": -1.3435424645102945,
-    "is_min30": false,
+    "value": 3386.6,
+    "valid_from": "2026-12-25",
+    "previous": 3450.9,
+    "change_abs": null,
+    "change_pct": null,
+    "avg30": 3492.2138095238097,
+    "vs_avg30_pct": -3.0242652736720905,
+    "is_min30": true,
     "is_max30": false,
-    "backup_value": 3479.982346,
+    "backup_value": 3423.625829,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 83,
-    "valid_until": "2026-12-24",
-    "is_weekend_or_holiday": false
+    "score": 78,
+    "valid_until": "2026-12-28",
+    "is_weekend_or_holiday": true
   },
   "news": [
     {
-      "title": "Manifestaciones en el centro de Bogotá afectan operación de TransMilenio",
-      "link": "https://caracol.com.co/2026/12/24/manifestaciones-en-el-centro-de-bogota-afectan-operacion-de-transmilenio/",
+      "title": "¿Trancones por obras en la Autopista Norte? Estos son los cierres y desvíos en la calle 170 desde el 26 de diciembre",
+      "link": "https://www.semana.com/vehiculos/articulo/trancones-por-obras-en-la-autopista-norte-estos-son-los-cierres-y-desvios-en-la-calle-170-desde-el-26-de-diciembre/202615/",
+      "source": "Semana - Bogotá"
+    },
+    {
+      "title": "Los taxis, el transporte especial y los camiones sí tendrán Pico y placa el 31 de diciembre en Bogotá",
+      "link": "https://www.infobae.com/colombia/2026/12/25/los-taxis-el-transporte-especial-y-los-camiones-si-tendran-pico-y-placa-el-31-de-diciembre-en-bogota/",
+      "source": "Infobae Colombia"
+    },
+    {
+      "title": "¡Pilas! Alcaldía de Bogotá anunció pico y placa regional 27 de diciembre: ¿El 25 regirá la medida?",
+      "link": "https://caracol.com.co/2026/12/25/pilas-alcaldia-de-bogota-anuncio-pico-y-placa-regional-27-de-diciembre-el-25-regira-la-medida/",
       "source": "Caracol Radio"
     },
     {
-      "title": "¿No logra pagar el pico y placa solidario en Bogotá este 24 de diciembre? Esto dijo el Distrito sobre las demoras en el sistema",
-      "link": "https://www.semana.com/vehiculos/articulo/no-logra-pagar-el-pico-y-placa-solidario-en-bogota-este-24-de-diciembre-esto-dijo-el-distrito-sobre-las-demoras-en-el-sistema/202642/",
-      "source": "Semana - Bogotá"
-    },
-    {
-      "title": "Pico y placa regional el domingo 27 de diciembre en Bogotá: estas son las restricciones para ingresar a la capital",
-      "link": "https://www.semana.com/vehiculos/articulo/pico-y-placa-regional-el-domingo-27-de-diciembre-en-bogota-estas-son-las-restricciones-para-ingresar-a-la-capital/202635/",
-      "source": "Semana - Bogotá"
-    },
-    {
-      "title": "Pico y placa solidario en Bogotá: cuándo aplica en Navidad y cómo reconocer las páginas falsas que estafan a los conductores",
-      "link": "https://www.eltiempo.com/bogota/pico-y-placa-solidario-en-bogota-cuando-aplica-en-navidad-y-como-reconocer-las-paginas-falsas-que-estafan-a-los-conductores-3611749",
-      "source": "El Tiempo - Bogotá"
+      "title": "Movilidad en Bogotá del 24 de diciembre: principales corredores de la ciudad registran condiciones normales de tránsito",
+      "link": "https://www.infobae.com/colombia/2026/12/24/movilidad-en-bogota-en-vivo-hoy-24-de-diciembre-accidente-entre-dos-vehiculos-y-una-motocicleta-complica-el-trafico-en-la-localidad-de-suba/",
+      "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "No hay mal que dure cien años, ni cuerpo que lo resista.",
-    "author": "Anónimo",
+    "text": "No hay camino para la paz; la paz es el camino.",
+    "author": "Mahatma Gandhi",
     "origin": "local"
   }
 }
