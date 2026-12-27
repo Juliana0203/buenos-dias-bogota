@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "name": "Juli",
-  "greeting": "Buen sábado, Juli. Que el día te sorprenda con algo bueno. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_22",
+  "greeting": "Hola, Juli. Que hoy avances en lo que más te entusiasma. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_27",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,67 +10,79 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 96 % en la tarde (pico hacia las 17:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 98 % en la tarde (pico hacia las 15:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.infobae.com/colombia/2026/12/26/embalses-de-chingaza-pierden-terreno-y-se-acercan-al-cierre-de-2026-con-una-nueva-alerta-para-bogota/\">Embalses de Chingaza pierden terreno y se acercan al cierre de 2026 con una nueva alerta para Bogotá</a> (Infobae Colombia).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.infobae.com/colombia/2026/12/26/suspenden-el-reversible-de-la-via-al-llano-para-el-retorno-de-navidad-y-anuncian-cambios-en-la-salida-norte-de-bogota/\">Suspenden el reversible de la vía al Llano para el retorno de Navidad y anuncian cambios en la salida norte de Bogotá</a> (Infobae Colombia) (+1 alerta(s) más).",
+        "detail": ""
+      },
+      {
+        "key": "uv_extreme",
+        "priority": 5,
+        "headline": "☀️ <b>Radiación UV muy alta:</b> índice UV 8; indispensable bloqueador solar.",
+        "detail": ""
+      },
+      {
+        "key": "trm_move",
+        "priority": 6,
+        "headline": "💵 <b>Movimiento en la TRM:</b> $3.386,60 por dólar (mínimo de 30 días).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 13 °C a 21 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&amp;at_campaign=rss\">Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 71 %, lluvia 78 %, aire 60 %, TRM 76 %</i>"
+    "useful_line": "💡 Hoy: Clima: 13 °C a entre 19 y 22 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&amp;at_campaign=rss\">Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 55 %, lluvia 78 %, aire 60 %, TRM 76 %</i>"
   },
   "summary": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "sent": "1",
-    "temp_min": "12.6",
-    "temp_max": "21.1",
-    "rain_prob": "96",
-    "aqi": "71",
+    "temp_min": "12.8",
+    "temp_max": "21.8",
+    "rain_prob": "98",
+    "aqi": "75",
     "trm": "3386.60",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_22"
+    "greeting_id": "gen_27"
   },
   "weather": {
     "temp": {
-      "value": 21.1,
-      "low": 19.9,
-      "high": 22.0,
-      "spread": 2.1000000000000014,
+      "value": 21.8,
+      "low": 18.4,
+      "high": 22.1,
+      "spread": 3.700000000000003,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 71
+      "score": 55
     },
     "feels_like": {
-      "value": 21.5,
-      "low": 21.2,
-      "high": 22.6,
-      "spread": 1.4000000000000021,
+      "value": 22.0,
+      "low": 17.6,
+      "high": 23.3,
+      "spread": 5.699999999999999,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 86
+      "score": 50
     },
     "tmin": {
-      "value": 12.6,
-      "low": 12.0,
-      "high": 14.4,
-      "spread": 2.4000000000000004,
+      "value": 12.8,
+      "low": 12.7,
+      "high": 13.7,
+      "spread": 1.0,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -79,28 +91,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 76
+      "score": 90
     },
     "tmax": {
-      "value": 21.1,
-      "low": 21.0,
-      "high": 22.7,
-      "spread": 1.6999999999999993,
+      "value": 21.8,
+      "low": 18.7,
+      "high": 22.1,
+      "spread": 3.400000000000002,
       "n": 3,
-      "confidence": "alta",
-      "disagree": false,
+      "confidence": "media",
+      "disagree": true,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 83
+      "score": 66
     },
     "wind_kmh": {
-      "value": 5.8,
-      "low": 4.8,
-      "high": 9.0,
-      "spread": 4.2,
+      "value": 7.1,
+      "low": 6.8,
+      "high": 8.5,
+      "spread": 1.7000000000000002,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -109,12 +121,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 92
+      "score": 97
     },
     "uv": {
-      "value": 7.6,
-      "low": 7.6,
-      "high": 7.6,
+      "value": 8.25,
+      "low": 8.25,
+      "high": 8.25,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -126,10 +138,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 36.5,
-        "low": 30.0,
-        "high": 43.0,
-        "spread": 13.0,
+        "value": 38.0,
+        "low": 28.0,
+        "high": 48.0,
+        "spread": 20.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -137,9 +149,23 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 84
+        "score": 76
       },
       "tarde": {
+        "value": 98.5,
+        "low": 97.0,
+        "high": 100.0,
+        "spread": 3.0,
+        "n": 2,
+        "confidence": "media",
+        "disagree": false,
+        "sources": [
+          "Open-Meteo/ECMWF",
+          "Open-Meteo/GFS"
+        ],
+        "score": 96
+      },
+      "noche": {
         "value": 96.5,
         "low": 93.0,
         "high": 100.0,
@@ -152,30 +178,16 @@
           "Open-Meteo/GFS"
         ],
         "score": 92
-      },
-      "noche": {
-        "value": 95.0,
-        "low": 90.0,
-        "high": 100.0,
-        "spread": 10.0,
-        "n": 2,
-        "confidence": "media",
-        "disagree": false,
-        "sources": [
-          "Open-Meteo/ECMWF",
-          "Open-Meteo/GFS"
-        ],
-        "score": 88
       }
     },
-    "rain_peak_hour": 17,
-    "rain_peak_pct": 96.5,
+    "rain_peak_hour": 15,
+    "rain_peak_pct": 98.5,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "alta",
+    "confidence": "media",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
@@ -184,24 +196,24 @@
     "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 13.1,
-        "high": 21.1,
+        "low": 13.3,
+        "high": 18.5,
         "n": 3
       },
       "tarde": {
-        "low": 16.6,
-        "high": 21.5,
+        "low": 17.2,
+        "high": 22.0,
         "n": 3
       },
       "noche": {
-        "low": 15.3,
-        "high": 16.1,
+        "low": 14.7,
+        "high": 16.2,
         "n": 3
       }
     },
-    "score": 71,
+    "score": 55,
     "rain_score": 78,
-    "now_hour": 12,
+    "now_hour": 13,
     "period_hours": {
       "mañana": [
         6,
@@ -218,7 +230,7 @@
     }
   },
   "air": {
-    "aqi": 71.0,
+    "aqi": 75.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -232,11 +244,11 @@
     "previous": 3450.9,
     "change_abs": null,
     "change_pct": null,
-    "avg30": 3487.2229999999995,
-    "vs_avg30_pct": -2.8854764951940157,
+    "avg30": 3479.661578947368,
+    "vs_avg30_pct": -2.6744433858283485,
     "is_min30": true,
     "is_max30": false,
-    "backup_value": 3427.81749,
+    "backup_value": 3427.188397,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
@@ -248,13 +260,28 @@
   },
   "news": [
     {
-      "title": "Embalses de Chingaza pierden terreno y se acercan al cierre de 2026 con una nueva alerta para Bogotá",
-      "link": "https://www.infobae.com/colombia/2026/12/26/embalses-de-chingaza-pierden-terreno-y-se-acercan-al-cierre-de-2026-con-una-nueva-alerta-para-bogota/",
+      "title": "Habrá pico y placa regional en Bogotá este domingo 27 de diciembre: estos son los horarios de entrada a la capital y más medidas de movilidad",
+      "link": "https://www.eltiempo.com/bogota/habra-pico-y-placa-regional-en-bogota-estas-son-las-medidas-y-restricciones-de-movilidad-para-este-domingo-27-de-diciembre-3612043",
+      "source": "El Tiempo - Bogotá"
+    },
+    {
+      "title": "Pico y placa en Bogotá 28, 29, 30 y 31 de diciembre 2026: Vehículos que no circulan y excepciones",
+      "link": "https://caracol.com.co/2026/12/27/pico-y-placa-en-bogota-28-29-30-y-31-de-diciembre-2026-vehiculos-que-no-circulan-y-excepciones/",
+      "source": "Caracol Radio"
+    },
+    {
+      "title": "Suspenden el reversible de la vía al Llano para el retorno de Navidad y anuncian cambios en la salida norte de Bogotá",
+      "link": "https://www.infobae.com/colombia/2026/12/26/suspenden-el-reversible-de-la-via-al-llano-para-el-retorno-de-navidad-y-anuncian-cambios-en-la-salida-norte-de-bogota/",
       "source": "Infobae Colombia"
+    },
+    {
+      "title": "Plan retorno en Bogotá y Cundinamarca: reversible suspendido y medidas de movilidad",
+      "link": "https://caracol.com.co/2026/12/27/plan-retorno-en-bogota-y-cundinamarca-reversible-suspendido-y-medidas-de-movilidad/",
+      "source": "Caracol Radio"
     }
   ],
   "quote": {
-    "text": "Cada día es una nueva oportunidad para cambiar tu vida.",
+    "text": "Poco a poco se va lejos.",
     "author": "Anónimo",
     "origin": "local"
   }
