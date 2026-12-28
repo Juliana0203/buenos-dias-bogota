@@ -1,5 +1,118 @@
 [
   {
+    "week_id": "2026-W52",
+    "year": 2026,
+    "week_num": 52,
+    "date": "2026-12-27",
+    "format_name": "tres_cambios",
+    "story_of_the_week": "Foco en machine learning aplicado (2 de 6 lecturas, destacando arXiv, Hugging Face Papers).",
+    "topics": [
+      "Ingeniería de software",
+      "Machine learning aplicado",
+      "Probabilidad y optimización"
+    ],
+    "markdown_path": "digests/2026/2026-W52.md",
+    "pieces": [
+      {
+        "id": "p_307dc878",
+        "role": "Paper accesible",
+        "topic": "ml_applied",
+        "topic_label": "Machine learning aplicado",
+        "original_title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "title_es": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "hook": "Relevante para machine learning aplicado por multimodal, agent · área cs.RO, cs.AI.",
+        "summary_es": "[EN] Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
+        "reading_minutes": 0,
+        "url": "http://arxiv.org/abs/2612.41437v1",
+        "source": "arXiv",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_d144207a",
+        "role": "Paper profundo",
+        "topic": "prob_optimization",
+        "topic_label": "Probabilidad y optimización",
+        "original_title": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "title_es": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "hook": "Relevante para probabilidad y optimización por convex, optimization, gradient · por Maxim Divilkovskiy.",
+        "summary_es": "[EN] Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization.",
+        "reading_minutes": 0,
+        "url": "https://huggingface.co/papers/2612.38130",
+        "source": "Hugging Face Papers",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_a606fa38",
+        "role": "Paper aplicado",
+        "topic": "software_engineering",
+        "topic_label": "Ingeniería de software",
+        "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "title_es": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "hook": "Relevante para ingeniería de software por open source, tool, performance · por Yuxuan Zhang et al.",
+        "summary_es": "[EN] Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+        "reading_minutes": 0,
+        "url": "https://huggingface.co/papers/2612.41450",
+        "source": "Hugging Face Papers",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_f3df2abb",
+        "role": "Noticia / Lanzamiento",
+        "topic": "software_engineering",
+        "topic_label": "Ingeniería de software",
+        "original_title": "Publishing Git repos with a static site generator",
+        "title_es": "Publishing Git repos with a static site generator",
+        "hook": "Relevante para ingeniería de software por open source, github, repository.",
+        "summary_es": "[EN] Via Lobste.rs Tags: git, open-source.",
+        "reading_minutes": 0,
+        "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+        "source": "Simon Willison",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_1fee6f22",
+        "role": "Noticia / Lanzamiento",
+        "topic": "ml_applied",
+        "topic_label": "Machine learning aplicado",
+        "original_title": "Quoting Boris Cherny",
+        "title_es": "Quoting Boris Cherny",
+        "hook": "Relevante para machine learning aplicado por agent, llm.",
+        "summary_es": "[EN] When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
+        "reading_minutes": 0,
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "source": "Simon Willison",
+        "outside_radar": false,
+        "project_line": ""
+      },
+      {
+        "id": "p_59e7e9d4",
+        "role": "Herramienta / Repo",
+        "topic": "prob_optimization",
+        "topic_label": "Probabilidad y optimización",
+        "original_title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+        "title_es": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+        "hook": "Relevante para probabilidad y optimización por stochastic, convex, gradient · área math.OC, cs.LG.",
+        "summary_es": "[EN] We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes.",
+        "reading_minutes": 0,
+        "url": "http://arxiv.org/abs/2612.41420v1",
+        "source": "arXiv",
+        "outside_radar": false,
+        "project_line": ""
+      }
+    ],
+    "concept": {
+      "term": "Optimización estocástica",
+      "explanation": "Actualiza los parámetros del modelo usando estimaciones ruidosas del gradiente calculadas sobre muestras aleatorias pequeñas en vez de evaluar todo el conjunto de datos en cada paso.",
+      "everyday_example": "Es como probar una cucharada de sopa para decidir si le falta sal en lugar de tener que tomarse toda la olla antes de ajustar la receta.",
+      "from_readings": true
+    },
+    "challenge": "Lectura enfocada (20 min): lee el abstract y la conclusión de «RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents» y escribe 3 notas concretas sobre cómo aplicar la idea en tu stack."
+  },
+  {
     "week_id": "2026-W51",
     "year": 2026,
     "week_num": 51,
