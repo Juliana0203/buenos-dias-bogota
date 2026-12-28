@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "sent": "1",
-  "temp_min": "10.1",
-  "temp_max": "19.7",
-  "rain_prob": "100",
-  "aqi": "74",
-  "trm": "3158.43",
-  "confidence": "baja",
-  "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-  "greeting_id": ""
- },
- {
   "date": "2026-10-27",
   "sent": "1",
   "temp_min": "10.2",
@@ -718,5 +706,17 @@
   "confidence": "baja",
   "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
   "greeting_id": "gen_27"
+ },
+ {
+  "date": "2026-12-28",
+  "sent": "1",
+  "temp_min": "13.5",
+  "temp_max": "20.0",
+  "rain_prob": "100",
+  "aqi": "73",
+  "trm": "3386.60",
+  "confidence": "baja",
+  "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
+  "greeting_id": "mon_00"
  }
 ]
