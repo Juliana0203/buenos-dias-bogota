@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "name": "Juli",
-  "greeting": "Buenos días, Juli. Lunes de arranque: con calma y con ganas. Parece que hoy Bogotá se pone romántica con la lluvia.",
-  "greeting_id": "mon_00",
+  "greeting": "Hola, Juli, buen día. Aquí va tu resumen para salir tranquila a la calle. Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
+  "greeting_id": "gen_03",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -10,43 +10,37 @@
       {
         "key": "rain_outing",
         "priority": 1,
-        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 100 % en la tarde (pico hacia las 17:00).",
+        "headline": "☔ <b>Hoy sí lleva paraguas:</b> lluvia al 99 % en la tarde (pico hacia las 15:00).",
         "detail": ""
       },
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/obras-del-metro-de-bogota-obligan-al-cierre-de-parte-de-la-estacion-de-transmilenio-de-la-calle-72-asi-sera-la-operacion-3612253\">Obras del Metro de Bogotá obligan al cierre de parte de la estación de TransMilenio de la calle 72: así será la operación</a> (El Tiempo - Bogotá) (+2 alerta(s) más).",
-        "detail": ""
-      },
-      {
-        "key": "trm_move",
-        "priority": 6,
-        "headline": "💵 <b>Movimiento en la TRM:</b> $3.386,60 por dólar (-1,86% vs. ayer).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.semana.com/nacion/bogota/articulo/transmilenio-suspendera-ocho-rutas-durante-las-vacaciones-de-fin-de-ano-estas-son-las-fechas/202640/\">TransMilenio suspenderá ocho rutas durante las vacaciones de fin de año: estas son las fechas</a> (Semana - Bogotá) (+2 alerta(s) más).",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 14 °C a entre 18 y 22 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-xml-mrss\">Las exportaciones de armas terminan 2026 en nivel récord en Alemania</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 64 %, lluvia 75 %, aire 60 %, TRM 91 %</i>"
+    "useful_line": "💡 Hoy: Clima: entre 11 y 15 °C a 21 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://www.dw.com/es/derrumbe-en-leverkusen-contrarreloj-para-hallar-supervivientes/a-80311517?maca=spa-rss-sp-all-1122-xml-mrss\">Derrumbe en Leverkusen: contrarreloj para hallar supervivientes</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 67 %, lluvia 75 %, aire 60 %, TRM 98 %</i>"
   },
   "summary": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "sent": "1",
-    "temp_min": "13.5",
-    "temp_max": "20.0",
-    "rain_prob": "100",
-    "aqi": "73",
-    "trm": "3386.60",
+    "temp_min": "12.5",
+    "temp_max": "21.0",
+    "rain_prob": "99",
+    "aqi": "63",
+    "trm": "3406.91",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "mon_00"
+    "greeting_id": "gen_03"
   },
   "weather": {
     "temp": {
-      "value": 16.9,
-      "low": 16.7,
-      "high": 18.3,
-      "spread": 1.6000000000000014,
+      "value": 20.6,
+      "low": 19.4,
+      "high": 21.7,
+      "spread": 2.3000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -55,43 +49,28 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 76
+      "score": 69
     },
     "feels_like": {
-      "value": 16.1,
-      "low": 15.5,
-      "high": 19.0,
-      "spread": 3.5,
+      "value": 20.0,
+      "low": 19.3,
+      "high": 22.0,
+      "spread": 2.6999999999999993,
       "n": 3,
-      "confidence": "media",
-      "disagree": true,
+      "confidence": "alta",
+      "disagree": false,
       "sources": [
         "Open-Meteo/ECMWF",
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 65
+      "score": 73
     },
     "tmin": {
-      "value": 13.5,
-      "low": 13.4,
-      "high": 14.0,
-      "spread": 0.5999999999999996,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 94
-    },
-    "tmax": {
-      "value": 20.0,
-      "low": 17.9,
-      "high": 21.5,
-      "spread": 3.6000000000000014,
+      "value": 12.5,
+      "low": 11.3,
+      "high": 14.6,
+      "spread": 3.299999999999999,
       "n": 3,
       "confidence": "media",
       "disagree": true,
@@ -100,13 +79,13 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 64
+      "score": 67
     },
-    "wind_kmh": {
-      "value": 8.1,
-      "low": 2.5,
-      "high": 9.7,
-      "spread": 7.199999999999999,
+    "tmax": {
+      "value": 21.0,
+      "low": 19.4,
+      "high": 21.7,
+      "spread": 2.3000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +94,27 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 86
+      "score": 77
+    },
+    "wind_kmh": {
+      "value": 5.4,
+      "low": 2.6,
+      "high": 7.4,
+      "spread": 4.800000000000001,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 90
     },
     "uv": {
-      "value": 7.2,
-      "low": 7.2,
-      "high": 7.2,
+      "value": 7.25,
+      "low": 7.25,
+      "high": 7.25,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,10 +126,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 59.0,
-        "low": 56.0,
-        "high": 62.0,
-        "spread": 6.0,
+        "value": 38.5,
+        "low": 26.0,
+        "high": 51.0,
+        "spread": 25.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -143,13 +137,13 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 93
+        "score": 70
       },
       "tarde": {
-        "value": 100.0,
-        "low": 100.0,
+        "value": 99.0,
+        "low": 98.0,
         "high": 100.0,
-        "spread": 0.0,
+        "spread": 2.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -160,10 +154,10 @@
         "score": 98
       },
       "noche": {
-        "value": 96.0,
-        "low": 94.0,
-        "high": 98.0,
-        "spread": 4.0,
+        "value": 94.5,
+        "low": 89.0,
+        "high": 100.0,
+        "spread": 11.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -171,43 +165,43 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 95
+        "score": 87
       }
     },
-    "rain_peak_hour": 17,
+    "rain_peak_hour": 15,
     "rain_peak_pct": 99.0,
     "sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS",
       "Open-Meteo/ICON"
     ],
-    "confidence": "baja",
+    "confidence": "media",
     "rain_sources": [
       "Open-Meteo/ECMWF",
       "Open-Meteo/GFS"
     ],
-    "rain_confidence": "baja",
-    "rain_note": "lluvia probable, aunque 2 modelos no la ven",
+    "rain_confidence": "alta",
+    "rain_note": "lluvia probable, aunque un modelo no la ve",
     "feels_periods": {
       "mañana": {
-        "low": 13.8,
-        "high": 19.5,
+        "low": 13.4,
+        "high": 21.4,
         "n": 3
       },
       "tarde": {
-        "low": 16.1,
-        "high": 21.3,
+        "low": 17.7,
+        "high": 20.3,
         "n": 3
       },
       "noche": {
         "low": 15.0,
-        "high": 15.5,
+        "high": 16.6,
         "n": 3
       }
     },
-    "score": 64,
+    "score": 67,
     "rain_score": 75,
-    "now_hour": 17,
+    "now_hour": 15,
     "period_hours": {
       "mañana": [
         6,
@@ -224,7 +218,7 @@
     }
   },
   "air": {
-    "aqi": 73.0,
+    "aqi": 63.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -233,49 +227,44 @@
     "confidence": "baja"
   },
   "trm": {
-    "value": 3386.6,
-    "valid_from": "2026-12-25",
-    "previous": 3450.9,
-    "change_abs": -64.30000000000018,
-    "change_pct": -1.8632820423657648,
-    "avg30": 3479.661578947368,
-    "vs_avg30_pct": -2.6744433858283485,
-    "is_min30": true,
+    "value": 3406.91,
+    "valid_from": "2026-12-29",
+    "previous": 3386.6,
+    "change_abs": 20.309999999999945,
+    "change_pct": 0.5997165298529483,
+    "avg30": 3474.843157894737,
+    "vs_avg30_pct": -1.9549992563087382,
+    "is_min30": false,
     "is_max30": false,
-    "backup_value": 3402.657497,
+    "backup_value": 3408.456607,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 91,
-    "valid_until": "2026-12-28",
+    "score": 98,
+    "valid_until": "2026-12-29",
     "is_weekend_or_holiday": false
   },
   "news": [
-    {
-      "title": "Obras del Metro de Bogotá obligan al cierre de parte de la estación de TransMilenio de la calle 72: así será la operación",
-      "link": "https://www.eltiempo.com/bogota/obras-del-metro-de-bogota-obligan-al-cierre-de-parte-de-la-estacion-de-transmilenio-de-la-calle-72-asi-sera-la-operacion-3612253",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "¡Programe su viaje! Estas son las rutas de TransMilenio y Sitp que no operarán en fin de año y comienzos de 2027",
-      "link": "https://www.eltiempo.com/bogota/programe-su-viaje-estas-son-las-rutas-de-transmilenio-y-sitp-que-no-operaran-en-fin-de-ano-y-comienzos-de-3612359",
-      "source": "El Tiempo - Bogotá"
-    },
     {
       "title": "TransMilenio suspenderá ocho rutas durante las vacaciones de fin de año: estas son las fechas",
       "link": "https://www.semana.com/nacion/bogota/articulo/transmilenio-suspendera-ocho-rutas-durante-las-vacaciones-de-fin-de-ano-estas-son-las-fechas/202640/",
       "source": "Semana - Bogotá"
     },
     {
-      "title": "Este jueves 31 de diciembre no habrá pico y placa en Bogotá: así funcionará la medida durante el fin de año",
-      "link": "https://www.eltiempo.com/bogota/este-jueves-31-de-diciembre-no-habra-pico-y-placa-en-bogota-asi-funcionara-la-medida-durante-el-fin-de-ano-3612298",
-      "source": "El Tiempo - Bogotá"
+      "title": "Movilidad en Bogotá en VIVO hoy, 29 de diciembre: cierre temporal del Portal Suba por procedimiento policial",
+      "link": "https://www.infobae.com/colombia/2026/12/29/movilidad-en-bogota-en-vivo-hoy-29-de-diciembre-la-salida-de-la-calle-80-y-la-calle-13-presentan-alto-flujo-vehicular/",
+      "source": "Infobae Colombia"
+    },
+    {
+      "title": "Claudia López sacó pecho por el TransMiCable de San Cristóbal y lanzó pullas a Carlos Fernando Galán: “Dejó perder plata”",
+      "link": "https://www.infobae.com/colombia/2026/12/29/claudia-lopez-saco-pecho-por-el-transmicable-de-san-cristobal-y-lanzo-pullas-a-carlos-fernando-galan-dejo-perder-plata/",
+      "source": "Infobae Colombia"
     }
   ],
   "quote": {
-    "text": "Más vale tarde que nunca.",
+    "text": "A quien madruga, Dios le ayuda.",
     "author": "Anónimo",
     "origin": "local"
   }
