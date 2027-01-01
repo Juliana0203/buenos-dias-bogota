@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "name": "Juli",
-  "greeting": "Buen jueves, Juli. Un vistazo rápido a lo que importa hoy. Dato: mañana es festivo (Año Nuevo). Ojo que hoy el cielo anda con ganas de llorar; mejor sal con paraguas.",
-  "greeting_id": "gen_13",
+  "greeting": "Hola, Juli, ¡por fin viernes! Último empujón antes de desconectar. Hoy es festivo (Año Nuevo): a disfrutar el descanso. Parece que hoy Bogotá se pone romántica con la lluvia.",
+  "greeting_id": "fri_02",
   "relevance": {
     "triggered": true,
     "silent": false,
@@ -16,37 +16,37 @@
       {
         "key": "mobility_news",
         "priority": 2,
-        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.eltiempo.com/bogota/misterio-en-la-via-bogota-girardot-motocicleta-abandonada-cerca-de-un-peaje-activo-cierre-preventivo-en-el-corredor-esto-se-sabe-3612993\">Trancón en la vía Bogotá-Girardot: motocicleta abandonada cerca de un peaje provocó cierre preventivo en el corredor este 31 de diciembre</a> (El Tiempo - Bogotá).",
+        "headline": "🚌 <b>Alerta de movilidad:</b> <a href=\"https://www.elespectador.com/bogota/los-hechos-que-marcaron-a-bogota-en-2026/\">Los hechos que marcaron a Bogotá en 2026</a> (El Espectador).",
         "detail": ""
       },
       {
-        "key": "holiday_tomorrow",
+        "key": "holiday_today",
         "priority": 7,
-        "headline": "📅 <b>Mañana es festivo:</b> Año Nuevo; tenlo presente para tus planes.",
+        "headline": "🎉 <b>Hoy es festivo en Colombia:</b> Año Nuevo.",
         "detail": ""
       }
     ],
-    "useful_line": "💡 Hoy: Clima: 13 °C a 22 °C, lleva chaqueta ligera y ropa fresca para las horas de más calor · buena noticia: <a href=\"https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html\">2026 cierra con un calentamiento récord mientras se diluye la lucha climática internacional</a>.",
-    "confidence_line": "<i>Confianza del dato: clima 70 %, lluvia 84 %, aire 60 %, TRM 72 %</i>"
+    "useful_line": "💡 Hoy: Clima: 12 °C a 19 °C, lleva chaqueta ligera · buena noticia: <a href=\"https://news.un.org/feed/view/es/story/2026/12/1542346\">La ONU recorta su presupuesto a 3390 millones de dólares para 2027</a>.",
+    "confidence_line": "<i>Confianza del dato: clima 79 %, lluvia 91 %, aire 60 %, TRM 98 %</i>"
   },
   "summary": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "sent": "1",
-    "temp_min": "12.7",
-    "temp_max": "22.0",
+    "temp_min": "12.5",
+    "temp_max": "19.3",
     "rain_prob": "100",
-    "aqi": "71",
+    "aqi": "64",
     "trm": "3466.66",
     "confidence": "baja",
     "sources": "Open-Meteo/ECMWF; Open-Meteo/GFS; Open-Meteo/ICON; Open-Meteo AQ; TRM Superfinanciera; open.er-api.com",
-    "greeting_id": "gen_13"
+    "greeting_id": "fri_02"
   },
   "weather": {
     "temp": {
-      "value": 19.0,
-      "low": 18.8,
-      "high": 19.1,
-      "spread": 0.3000000000000007,
+      "value": 17.4,
+      "low": 17.0,
+      "high": 18.3,
+      "spread": 1.3000000000000007,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -55,12 +55,42 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 89
+      "score": 79
     },
     "feels_like": {
-      "value": 19.6,
-      "low": 18.0,
-      "high": 19.8,
+      "value": 17.5,
+      "low": 17.1,
+      "high": 17.8,
+      "spread": 0.6999999999999993,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 93
+    },
+    "tmin": {
+      "value": 12.5,
+      "low": 12.3,
+      "high": 12.9,
+      "spread": 0.5999999999999996,
+      "n": 3,
+      "confidence": "alta",
+      "disagree": false,
+      "sources": [
+        "Open-Meteo/ECMWF",
+        "Open-Meteo/GFS",
+        "Open-Meteo/ICON"
+      ],
+      "score": 94
+    },
+    "tmax": {
+      "value": 19.3,
+      "low": 19.3,
+      "high": 21.1,
       "spread": 1.8000000000000007,
       "n": 3,
       "confidence": "alta",
@@ -72,41 +102,11 @@
       ],
       "score": 82
     },
-    "tmin": {
-      "value": 12.7,
-      "low": 11.6,
-      "high": 13.2,
-      "spread": 1.5999999999999996,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 84
-    },
-    "tmax": {
-      "value": 22.0,
-      "low": 19.0,
-      "high": 22.0,
-      "spread": 3.0,
-      "n": 3,
-      "confidence": "alta",
-      "disagree": false,
-      "sources": [
-        "Open-Meteo/ECMWF",
-        "Open-Meteo/GFS",
-        "Open-Meteo/ICON"
-      ],
-      "score": 70
-    },
     "wind_kmh": {
-      "value": 5.4,
-      "low": 2.9,
-      "high": 11.3,
-      "spread": 8.4,
+      "value": 6.9,
+      "low": 6.6,
+      "high": 10.5,
+      "spread": 3.9000000000000004,
       "n": 3,
       "confidence": "alta",
       "disagree": false,
@@ -115,12 +115,12 @@
         "Open-Meteo/GFS",
         "Open-Meteo/ICON"
       ],
-      "score": 83
+      "score": 92
     },
     "uv": {
-      "value": 7.7,
-      "low": 7.7,
-      "high": 7.7,
+      "value": 7.4,
+      "low": 7.4,
+      "high": 7.4,
       "spread": 0.0,
       "n": 1,
       "confidence": "baja",
@@ -132,10 +132,10 @@
     },
     "rain_periods": {
       "mañana": {
-        "value": 39.5,
-        "low": 34.0,
-        "high": 45.0,
-        "spread": 11.0,
+        "value": 64.5,
+        "low": 55.0,
+        "high": 74.0,
+        "spread": 19.0,
         "n": 2,
         "confidence": "media",
         "disagree": false,
@@ -143,7 +143,7 @@
           "Open-Meteo/ECMWF",
           "Open-Meteo/GFS"
         ],
-        "score": 87
+        "score": 77
       },
       "tarde": {
         "value": 100.0,
@@ -187,26 +187,26 @@
       "Open-Meteo/GFS"
     ],
     "rain_confidence": "alta",
-    "rain_note": "lluvia probable, aunque un modelo no la ve",
+    "rain_note": null,
     "feels_periods": {
       "mañana": {
         "low": 12.9,
-        "high": 22.6,
+        "high": 20.8,
         "n": 3
       },
       "tarde": {
-        "low": 17.5,
-        "high": 22.1,
+        "low": 16.7,
+        "high": 20.4,
         "n": 3
       },
       "noche": {
-        "low": 14.6,
-        "high": 16.1,
+        "low": 15.1,
+        "high": 16.4,
         "n": 3
       }
     },
-    "score": 70,
-    "rain_score": 84,
+    "score": 79,
+    "rain_score": 91,
     "now_hour": 15,
     "period_hours": {
       "mañana": [
@@ -224,7 +224,7 @@
     }
   },
   "air": {
-    "aqi": 71.0,
+    "aqi": 64.0,
     "level": "moderada",
     "pollutant": "PM2.5",
     "sources": [
@@ -236,46 +236,36 @@
     "value": 3466.66,
     "valid_from": "2026-12-31",
     "previous": 3419.64,
-    "change_abs": 47.01999999999998,
-    "change_pct": 1.3749985378577858,
-    "avg30": 3471.8247619047615,
-    "vs_avg30_pct": -0.14876217145038523,
+    "change_abs": null,
+    "change_pct": null,
+    "avg30": 3470.6275,
+    "vs_avg30_pct": -0.11431650328363387,
     "is_min30": false,
     "is_max30": false,
-    "backup_value": 3417.346527,
+    "backup_value": 3464.576454,
     "sources": [
       "TRM Superfinanciera",
       "open.er-api.com"
     ],
     "confidence": "alta",
-    "score": 72,
+    "score": 98,
     "valid_until": "2027-01-04",
-    "is_weekend_or_holiday": false
+    "is_weekend_or_holiday": true
   },
   "news": [
     {
-      "title": "No habrá pico y placa este 31 de diciembre en Bogotá: ¿cuándo volverá a regir la medida?",
-      "link": "https://www.eltiempo.com/bogota/no-habra-pico-y-placa-este-31-de-diciembre-en-bogota-cuando-volvera-a-regir-la-medida-3612959",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Trancón en la vía Bogotá-Girardot: motocicleta abandonada cerca de un peaje provocó cierre preventivo en el corredor este 31 de diciembre",
-      "link": "https://www.eltiempo.com/bogota/misterio-en-la-via-bogota-girardot-motocicleta-abandonada-cerca-de-un-peaje-activo-cierre-preventivo-en-el-corredor-esto-se-sabe-3612993",
-      "source": "El Tiempo - Bogotá"
-    },
-    {
-      "title": "Movilidad en Bogotá este 31 de diciembre EN VIVO: problemas en la salida de viajeros en el puente de fin de año por los principales corredores viales",
-      "link": "https://www.infobae.com/colombia/2026/12/31/movilidad-en-bogota-este-31-de-diciembre-en-vivo-problemas-en-la-salida-de-viajeros-en-el-puente-de-fin-de-ano-por-los-principales-corredores-viales/",
+      "title": "Movilidad en Bogotá este 1 de enero en vivo: así se encuentra el tránsito de vehículos en las entradas y salidas de la ciudad",
+      "link": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot/",
       "source": "Infobae Colombia"
     },
     {
-      "title": "Plan Éxodo y Retorno en Bogotá: cerca de 2 millones de carros se moverán en el festivo y rige pico y placa regional el domingo; conozca las medidas",
-      "link": "https://www.eltiempo.com/bogota/plan-exodo-y-retorno-en-bogota-cerca-de-2-millones-de-carros-se-moveran-en-el-festivo-y-rige-pico-y-placa-regional-el-domingo-conozca-las-medidas-3613047",
-      "source": "El Tiempo - Bogotá"
+      "title": "Los hechos que marcaron a Bogotá en 2026",
+      "link": "https://www.elespectador.com/bogota/los-hechos-que-marcaron-a-bogota-en-2026/",
+      "source": "El Espectador"
     }
   ],
   "quote": {
-    "text": "Después de la tormenta viene la calma.",
+    "text": "Al mal tiempo, buena cara.",
     "author": "Anónimo",
     "origin": "local"
   }
